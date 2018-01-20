@@ -1,7 +1,5 @@
 # Lights, Camera References
 
-## Words
-
 ## Movies
 
 * Stanley Kubrick, [*2001: A Space Odyssey - End scenes*](https://www.youtube.com/watch?v=ou6JNQwPWE0)
