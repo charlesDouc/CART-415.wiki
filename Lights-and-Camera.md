@@ -3,5 +3,4 @@ Before getting into it, I must confess that I don't find interesting the type of
 ## Ideas  // 01.15.18
 
 
-#### Under the spotlight
-This concept is based on a scene from the first Bioshock. 
+#### 
