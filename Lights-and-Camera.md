@@ -1,6 +1,6 @@
 Before getting into it, I must confess that I don't find interesting the type of game that TANKS! tries to be. I find the game **blend** and **déjà vu** without having any particular eye candy features. My goal in this project (as for all other projects this semester) is to **dissemble** TANKS! and transform the game in something completely different and exploiting new mechanics to create (or test) a **unique** user experience.  
 
-## Ideas  // 01.15.18
+# Ideas  // 01.15.18
 
 
 #### Horde
@@ -26,3 +26,14 @@ This is maybe a nostalgic idea but I can't get rid of it. It would be highly ins
 #### The light trail
 
 In this concept, the tank is trap in a maze, set completely in the dark. The player would have a torchlight of course to find his way but I want the maze to be complex and seen by a top-view camera. The twist of this idea is that the tank leaves a light trail on the ground behind him, so it may guide the player where he comes from and where he never went (like the bread in Hanzel and Gretel). However, I need to figure out more gameplay element, because in my opinion, mazes are far to be an interesting idea (usally boring and frustrating to player. Just have to think of the Water Temple in **Zelda Ocarina of Time**). 
+
+
+# Rough Prototype  // 01.22.18
+
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/spotted_roughPrototype.png)
+
+Yes. I decided to go with the idea *Projector*. Probably a bit of a foolish move, but I consider learning new Unity stuff while working on it. Also I already got some of my mechanics to work inside of Unity and in scripting. 
+
+#### The Lights
+
+Lights are really important in this project. They're acting as enemy to our little tank. I didn't want those lights to always be there. I instead wanted to have them light up by the player's progression. Since all the scenes are made like long corridors, it was pretty easy to solve this problem. I created a trigger for each light that when the player enters it, it turns on the red lights slowly and destroy itself (the trigger, so we don't have weird effects when the player goes backward and forward again). 
