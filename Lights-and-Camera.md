@@ -15,4 +15,9 @@ This would feel more like an experience and wouldn't really have gameplay. It wo
 
 #### Projector
 
-This might be a bit complicated and overscoping, but I really like the idea and the challenge behind it. What if the lights are the enemy of our little tank. 
+This might be a bit complicated and overscoping, but I really like the idea and the challenge behind it. What if the lights are the enemy of our little tank? In the sense that we don't have any other tanks in the scene and only red lights can harm the player (without really knowing where the lights are coming from). The lights can gives feedback to player by also creating a vibration sound (even if this project is focused on lights and camera), I think it would amplified the mystery effect around the lights. I imagined cameras that are static and change point of view when the player goes out of screen (like in old **Resident Evil**). This idea, however, reacquires me to jump in Blender to create some low poly mesh.
+
+
+#### Finding your way
+
+This is maybe a nostalgia idea but I can't get rid of it. It would be highly inspired by some of those **Rare** game (more like scenes in those games) on the **N64**. One scene that I can remember is in **Donkey Kong 64** when you need to travel into a perilous path in the dark, briefly light by some lightbulb on the celling. Another similar scene is in **Banjo Tooie** where the player is confronted with the same kind of room, but he needs to light up the path by trowing [flaming eggs](https://youtu.be/YEpEsTwSyNw?t=7m24s)(even if the player don't use them in the link I post here... pff). Anyway, it would be nice to create this kind of 3D platformer in the context of TANKS!. I can clearly see the player shooting shell to guide him while he tries to get on the other side of a dangerous path.
