@@ -58,3 +58,12 @@ For now, I only use one asset from outside Unity. Although, it is created by the
 #### What's Next
 
 Since light is really important, I want to integrate volumetric lighting into my scene. Also, I need to determine how the game begins and ends. I have to keep in mind that the deadline is not far away and that I don't have a lot of time to build quality levels. So the way I imagine it is a really short experience (like 5 min) with a simple beginning (the tank leaves a hangar), 4-5 different scenes shots/corridors, and an ending (tank enters a new hangar). That seems boring at first, but I need to make sure that every scene is perfect before doing more.
+
+# First problems  // 01.25.18
+
+#### Volumetric lights
+
+Soooooo.... Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3](https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect to creating heavy matter particules into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
+
+
+
