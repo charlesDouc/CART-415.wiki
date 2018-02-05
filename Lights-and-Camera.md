@@ -73,5 +73,4 @@ This is why I choose to go with this second solution. It works in the same way, 
 
 # The map  // 01.29.18
 
-
-
+This week, I worked a lot on how the player will navigate the environment in the game. In other words, I worked the map. At first, I tried having a long corridor that offers drastic turns (so it shouldn't be a go forward all the time). Although, I had trouble picturing a scenery with sharp turns and how the road would looks like.
