@@ -65,5 +65,9 @@ Since light is really important, I want to integrate volumetric lighting into my
 
 Soooooo.... Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3](https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect to creating heavy matter particules into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
 
+#### Setting the cameras
+
+
+
 
 
