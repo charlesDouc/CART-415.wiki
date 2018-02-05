@@ -1,4 +1,4 @@
-Before getting into it, I must confess that I don’t find interesting the type of game that TANKS! tries to be. I notice the game **blend** and **déjà vu** without having any particular eye candy features. My goal in this project (as for all other assignments this semester) is to **dissemble** TANKS! and transform the game in something completely different and exploiting new mechanics to create (or test) a **unique** user experience.  
+*Before getting into it, I must confess that I don’t find interesting the type of game that TANKS! tries to be. I notice the game **blend** and **déjà vu** without having any particular eye candy features. My goal in this project (as for all other assignments this semester) is to **dissemble** TANKS! and transform the game in something completely different and exploiting new mechanics to create (or test) a **unique** user experience.*  
 
 # Ideas  // 01.15.18
 
@@ -111,3 +111,8 @@ For now, it’s time for me to send this prototype to my friends and colleagues 
 
 That was **Projection**.
 Enjoy.
+
+## Builds
+
+* [Mac](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/MAC)
+* [Windows](https://github.com/charlesDouc/CART-415/tree/master/Builds/Projection/Windows)
