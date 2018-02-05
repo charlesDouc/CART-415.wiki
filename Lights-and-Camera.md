@@ -63,14 +63,24 @@ Since light is really important, I want to integrate volumetric lighting into my
 
 #### Volumetric lights
 
-Soooooo.... Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3](https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect to creating heavy matter particules into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
+Soooooo.... Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3](https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect for creating heavy matter particles into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
 
 #### Setting the cameras
 
-I had two main choices for how I would set up the cameras. The first one consists of colliders that act like triggers to the player. Each time the tank run into a trigger, a new transform position data is sent to the main camera. This method is pretty useful to keep only one camera to manage. Although, after some testing, I ran into some transform problem because you need to track not only the position, but also the rotation of the game object. Even if it's nicer to only have one camera in your hierarchy, it is more script heavy when you need to change some component on the camera (background, distance, etc.). 
+I had two main choices for how I would set up the cameras. The first one consists of colliders that act like triggers to the player. Each time the tank run into a trigger, a new transform position data is sent to the main camera. This method is pretty useful to keep only one camera to manage. Although, after some testing, I ran into some transform problem because you need to track not only the position, but also the rotation of the game object. Even if it's nicer to only have one camera in your hierarchy, it is more script heavy when you need to change some component of the camera (background, distance, etc.). 
 
-This is why I choose to go with this second solution. It works in the same way, however, when the player enters a trigger, it's not moving the main camera, but set active a new camera instead (while deactivating the previous camera). This method makes the camera script to be more flexible since each camera is independent on their components.
+This is why I choose to go with this second solution. It works in the same way, however, when the player enters a trigger, it's not moving the main camera, but set active a new camera instead (while deactivating the previous camera). This method makes the camera script to be more flexible since each camera is independent of their components.
 
 # The map  // 01.29.18
 
-This week, I worked a lot on how the player will navigate the environment in the game. In other words, I worked the map. At first, I tried having a long corridor that offers drastic turns (so it shouldn't be a go forward all the time). Although, I had trouble picturing a scenery with sharp turns and how the road would looks like.
+This week, I worked a lot on how the player will navigate the environment in the game. In other words, I worked on the map. At first, I tried having a long corridor that offers drastic turns (so it shouldn't be a go forward all the time). Although, I had trouble picturing scenery with sharp turns and how the road would look like. 
+
+That's when I had the idea of having only one path that changes behind the cameras. So I was going with some mechanics we can see in games like *Layers of Fears*, in which the environment can change in drastic methods. That brings the effect of being lost in your surroundings and not understanding where you are. I decided to use this kind of changing level in real time by using a common plane (path) for all areas.
+
+It maybe seemed to complicate, but it's simpler than what it looks like. Basically, our triggers for switching cameras will also be used to change the environment. I separated in different areas and scenery into specific game objects (zone 1, zone 2, zone 3, etc.). That way, when the camera change and you don't see from where you're coming from, you can completely change the environment without loading screens or having the player notice any change until he comes back into that space. 
+
+I personally think the fixed camera that I used to be a good set up to create this illusion. In the sense that the player can't move his own camera and look back at any time to see what's going on around him. It helped me also to have a feeling of being alone in the game. Some camera angles can be taken from very far (but you can still see the bright little antenna on the tank and the torchlight pointing in front of the player).  
+
+# No more gameplay (YES) // 02.02.18
+
+# Conclusion // 02.05.18 
