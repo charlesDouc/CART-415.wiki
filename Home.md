@@ -5,6 +5,6 @@ I divided the content in different sections, each reflecting a single project. A
 
 
 * [Lights & Camera](https://github.com/charlesDouc/CART-415/wiki/Lights-and-Camera) 
-* Sound
+* [Sounds](https://github.com/charlesDouc/CART-415/wiki/Sounds)
 * 3D Objects
 * Final Project
