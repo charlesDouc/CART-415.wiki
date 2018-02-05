@@ -69,6 +69,9 @@ Soooooo.... Since lights will be really important in my final prototype, I wante
 
 I had two main choices for how I would set up the cameras. The first one consists of colliders that act like triggers to the player. Each time the tank run into a trigger, a new transform position data is sent to the main camera. This method is pretty useful to keep only one camera to manage. Although, after some testing, I ran into some transform problem because you need to track not only the position, but also the rotation of the game object. Even if it's nicer to only have one camera in your hierarchy, it is more script heavy when you need to change some component on the camera (background, distance, etc.). 
 
-This is why I choose to go with this second solution. It works in the same way, however, when the player enters a trigger, it's not moving the main camera, but set active a new camera instead (while deactivating the previous camera). 
+This is why I choose to go with this second solution. It works in the same way, however, when the player enters a trigger, it's not moving the main camera, but set active a new camera instead (while deactivating the previous camera). This method makes the camera script to be more flexible since each camera is independent on their components.
+
+# The map  // 01.29.18
+
 
 
