@@ -77,6 +77,8 @@ This week, I worked a lot on how the player will navigate the environment in the
 
 That's when I had the idea of having only one path that changes behind the cameras. So I was going with some mechanics we can see in games like *Layers of Fears*, in which the environment can change in drastic methods. That brings the effect of being lost in your surroundings and not understanding where you are. I decided to use this kind of changing level in real time by using a common plane (path) for all areas.
 
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/mapStructure.jpg)
+
 It maybe seemed to complicate, but it's simpler than what it looks like. Basically, our triggers for switching cameras will also be used to change the environment. I separated in different areas and scenery into specific game objects (zone 1, zone 2, zone 3, etc.). That way, when the camera change and you don't see from where you're coming from, you can completely change the environment without loading screens or having the player notice any change until he comes back into that space. 
 
 I personally think the fixed camera that I used to be a good set up to create this illusion. In the sense that the player can't move his own camera and look back at any time to see what's going on around him. It helped me also to have a feeling of being alone in the game. Some camera angles can be taken from very far (but you can still see the bright little antenna on the tank and the torchlight pointing in front of the player).  
