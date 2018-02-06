@@ -20,7 +20,7 @@ This might be a bit complicated and over scoping, but I like the idea and the ch
 
 #### Finding Your Way
 
-This is maybe a nostalgic idea but I can’t get rid of it. It would be highly inspired by some of those **Rare** game (more like scenes in those games) on the **N64**. One setting that I can remember is in **Donkey Kong 64** when you need to travel into a perilous path in the dark, briefly light by some lightbulb on the ceiling. Another similar scene is in **Banjo Tooie** where the player is confronted with the same type of room, but he requires to light up the trail by throwing [flaming eggs] (https://youtu.be/YEpEsTwSyNw?t=7m24s) (even if the player doesn’t use them in the link I post here … pff). Anyway, it would be nice to create this kind of 3D platformer in the context of TANKS!. I can clearly see the player shooting shell to guide him while he tries to get on the other side of a dangerous path.
+This is maybe a nostalgic idea but I can’t get rid of it. It would be highly inspired by some of those **Rare** game (more like scenes in those games) on the **N64**. One setting that I can remember is in **Donkey Kong 64** when you need to travel into a perilous path in the dark, briefly light by some lightbulb on the ceiling. Another similar scene is in **Banjo Tooie** where the player is confronted with the same type of room, but he requires to light up the trail by throwing [flaming eggs](https://youtu.be/YEpEsTwSyNw?t=7m24s) (even if the player doesn’t use them in the link I post here … pff). Anyway, it would be nice to create this kind of 3D platformer in the context of TANKS!. I can clearly see the player shooting shell to guide him while he tries to get on the other side of a dangerous path.
 
 
 #### The Light Trail
