@@ -5,7 +5,7 @@
 
 #### Horde
 
-This concept turns around the [shotgun scene] (https://www.youtube.com/watch?v=8WcVZ4NLOjk) in **Bioshock**. Basically, the game starts in the dark, pitch dark. Then suddenly there’s a spotlight revealing a tank in the centre of the screen. The tank doesn’t move with the arrow keys like in TANKS!. Here, it can only rotate in itself sync with the movement of the user’s mouse. On click, the tank shoot the usual shell, lighting up the way under it. Multiple tanks are approaching the player, controlled by a really basic AI (making tanks shift toward the player). Once one enemy tank touch the player, game over. Opponent tanks would have different colours showing their hp (red = 1 hit, blue = 2 hits, black = 3 hits). 
+This concept turns around the [shotgun scene](https://www.youtube.com/watch?v=8WcVZ4NLOjk) in **Bioshock**. Basically, the game starts in the dark, pitch dark. Then suddenly there’s a spotlight revealing a tank in the centre of the screen. The tank doesn’t move with the arrow keys like in TANKS!. Here, it can only rotate in itself sync with the movement of the user’s mouse. On click, the tank shoot the usual shell, lighting up the way under it. Multiple tanks are approaching the player, controlled by a really basic AI (making tanks shift toward the player). Once one enemy tank touch the player, game over. Opponent tanks would have different colours showing their hp(red = 1 hit, blue = 2 hits, black = 3 hits). 
 
 
 #### Statues
@@ -52,7 +52,7 @@ Since I wish to have every focus on the tank and the lights, I decided to keep m
 
 #### The Assets
 
-For now, I only apply one asset from outside Unity. Although, it is created by the Unity team. It’s [Post-Processing Stack Asset] (https://assetstore.unity.com/packages/essentials/post-processing-stack-83912), available for free. This asset is really useful to add some punch into your lighting effect and other post-process essential. You just need to link a Post-Process to the main camera so all the scene viewed by the camera can make drastic visual changes. In the rough prototype, this helped me have the bloom effect on the red light.
+For now, I only apply one asset from outside Unity. Although, it is created by the Unity team. It’s [Post-Processing Stack Asset](https://assetstore.unity.com/packages/essentials/post-processing-stack-83912), available for free. This asset is really useful to add some punch into your lighting effect and other post-process essential. You just need to link a Post-Process to the main camera so all the scene viewed by the camera can make drastic visual changes. In the rough prototype, this helped me have the bloom effect on the red light.
 
 
 #### What’s Next
@@ -63,7 +63,7 @@ Since light is really important, I want to integrate volumetric lighting into my
 
 #### Volumetric lights
 
-Soooooo… Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3] (https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect for creating heavy matter particles into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
+Soooooo… Since lights will be really important in my final prototype, I wanted to try out implementing some volumetric lights into my scenes. I have the chance to have the asset [Fog Volume 3](https://assetstore.unity.com/packages/tools/particles-effects/fog-volume-3-81802), perfect for creating heavy matter particles into the air and have light passing through them. I started working on it on my PC at home without having any problem. However, the instant I got back on my MAC to continue working on the project, I discovered that the asset makes my whole computer run super slow (actually, so slow that the prototype would become unplayable). After many hours of trying to optimize my volumetric lights, I decided to move on and drop it to focus more on the gameplay than the effects.
 
 #### Setting the cameras
 
