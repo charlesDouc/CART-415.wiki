@@ -97,7 +97,7 @@ In the end, I don’t think eliminating the hurting lights will have a negative 
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/fullProtype_projection.png)
 
-**Projection** is done. I think it situates itself far away the original *TANK!* game, which is good, in my opinion. I definitely find the game going down the abstract path. Even if it’s linear and tells an exploration story, I believe I let a lot of places for the imagination of the player. 
+**Projection** is done. I think it situates itself far away the original *TANK!* game, which is good, in my opinion. I definitely find the game going down the abstract path. Even if it’s linear and tells an exploration story, I believe I let a lot of place for the imagination of the player. 
 
 Maybe this is because of the purity of the white lights have, but I feel some sense of divinity coming out of the game. Like if something more powerful than the tank is watching the player making his way. In that context, I see the red lights following the player like an evil entity that tries to reach the tank. 
 
