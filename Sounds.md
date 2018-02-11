@@ -5,3 +5,11 @@
 #### Tank orchestra
 
 This one is from boring mini games that 3D platform used to have (for no reason). Let's use for example one present in **[Banjo-Kazooie](https://www.youtube.com/watch?v=3zO4vXKtysY)**, in the belly of a turtle living in the swamp world. The rules are simple, there is a bunch of different turtles, making different sounds. They do a series of notes, and the player needs to memorize the sequence to redo it. With my idea, I don't want to have a prefab sequence necessarily, I prefer having an orchestra of tanks. The player will stand on a podium, and be the conductor. Shooting tanks will emit an instrument sound on impact. Shooting multiple shells would create chaos and cacophony. 
+
+#### The recording
+
+Probably my most absurd idea for this project. It takes place in a studio, and the player is in the post-production panel. From the window, you can see a tank in front of a microphone. The tank plays different air of saxophone at the end of his canon (making low notes when pointing down, and high notes when pointing up). The player could play with the panel to change the rhythm, or add effects to the record. Basically, in this concept, the player doesn't play a tank (or maybe?). He is playing the role of remixing the audio for the upcoming album of a popular saxophone tank player.
+
+#### Bat vision
+
+In this prototype, the player is exploring an environment. Although, all the environment is hidden in darkness. To be able to see, the player can hit space to release a sonic noise (coming from the canon) that reveals the edge of the world. This is base on how bats can orient themselves with ultrasound. The environment won't have colours, but when the sound is released (doing a ripple effect from the player), the edges of the object bright up in one single colour. Even if I found this idea appealing, I think this can turn the game into something much more similar to my first project with lights and cameras. If I decide to go with this idea, I need to figure out a way to produce something unique about the environment. 
