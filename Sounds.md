@@ -17,3 +17,9 @@ In this prototype, the player is exploring an environment. Although, all the env
 #### Hot/Cold
 
 Like in the bat vision idea, the player will navigate in a dark environment. His goal would be to find something. The process to achieve your goal would be the same as the hot/cold mechanic, but with sound. The closer the player is to the goal, the higher the pitch sound will be. On the contrary, if the player goes in the opposite direction from the target, the pitch will go lower at the same time. I think this idea can be interesting if I can create an appealing context for the game (having something unique in the sound effects). I think I can exploit the sounds to make a unique ambiance while minimizing the visual information to the player.
+
+#### Tank hero
+
+Having a **Guitar Hero** type of game, with tanks. I guess I can see a rhythm game made with tanks assets (having to shoot a precise moment). You could have 3 different "notes", each attributes to an angle from the hero tank's canon (up, middle, down). I picture the scene with the main tank on the left, and enemy tank going toward the player from the right in 3 different lines. When the enemy tanks/notes crossed a line, the player can shoot them, making a musical sound when the tank explodes. This can result in weird musical arrangement and can sometimes create something unique or just sound like a cacophony.
+
+# Rough prototype 02.12.18
