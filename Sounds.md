@@ -13,3 +13,7 @@ Probably my most absurd idea for this project. It takes place in a studio, and t
 #### Bat vision
 
 In this prototype, the player is exploring an environment. Although, all the environment is hidden in darkness. To be able to see, the player can hit space to release a sonic noise (coming from the canon) that reveals the edge of the world. This is base on how bats can orient themselves with ultrasound. The environment won't have colours, but when the sound is released (doing a ripple effect from the player), the edges of the object bright up in one single colour. Even if I found this idea appealing, I think this can turn the game into something much more similar to my first project with lights and cameras. If I decide to go with this idea, I need to figure out a way to produce something unique about the environment. 
+
+#### Hot/Cold
+
+Like in the bat vision idea, the player will navigate in a dark environment. His goal would be to find something. The process to achieve your goal would be the same as the hot/cold mechanic, but with sound. The closer the player is to the goal, the higher the pitch sound will be. On the contrary, if the player goes in the opposite direction from the target, the pitch will go lower at the same time. I think this idea can be interesting if I can create an appealing context for the game (having something unique in the sound effects). I think I can exploit the sounds to make a unique ambiance while minimizing the visual information to the player.
