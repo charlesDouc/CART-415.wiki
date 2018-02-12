@@ -23,3 +23,8 @@ Like in the bat vision idea, the player will navigate in a dark environment. His
 Having a **Guitar Hero** type of game, with tanks. I guess I can see a rhythm game made with tanks assets (having to shoot a precise moment). You could have 3 different "notes", each attributes to an angle from the hero tank's canon (up, middle, down). I picture the scene with the main tank on the left, and enemy tank going toward the player from the right in 3 different lines. When the enemy tanks/notes crossed a line, the player can shoot them, making a musical sound when the tank explodes. This can result in weird musical arrangement and can sometimes create something unique or just sound like a cacophony.
 
 # Rough prototype 02.12.18
+
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue.png)
+
+Well... Forget about all the ideas above, I kind of ditched them while working on them. Actually, after making some grey boxes for the *Tank Orchestra* and the *Hot/Cold*, I realized that something was missing. I like the idea of communication between the conductor and the tank musician in the orchestra concept. I also found the hide and seek gameplay coming out of the hot and cold concept. So I decided to merge those two aspects together and that's when *Dialogue* came up. 
+
