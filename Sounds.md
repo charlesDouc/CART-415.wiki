@@ -28,3 +28,12 @@ Having a **Guitar Hero** type of game, with tanks. I guess I can see a rhythm ga
 
 Well... Forget about all the ideas above, I kind of ditched them while working on them. Actually, after making some grey boxes for the *Tank Orchestra* and the *Hot/Cold*, I realized that something was missing. I like the idea of communication between the conductor and the tank musician in the orchestra concept. I also found the hide and seek gameplay coming out of the hot and cold concept. So I decided to merge those two aspects together and that's when *Dialogue* came up. 
 
+#### The concept
+
+*Dialogue* is ambitious. I failed again to make a reasonable size project knowing how much time I have to make it. However, I work on things that I want and like to make. Anyway. The concept of *Dialogue* is based around communication. The player controls this little tank that encounters a weird floating object in a vast empty area. This unknown object emit lights and weird noise. When the player came close to it, the object start playing tones and activating spotlight before fleeing away on another part of the map.
+
+This concept is obviously based on the famous [scene](https://www.youtube.com/watch?v=S4PYI6TzqYk) of the movie *Close encounters of the third kind* (Steven Spielberg, 1977). Communication between two entities that don't understand each other. That's why the tank would have tools to communicate, and since this project is oriented toward sounds (and part of languages are made from sounds), would be based on music notes. 
+
+#### The landscape
+
+ 
