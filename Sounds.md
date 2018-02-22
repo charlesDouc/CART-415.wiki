@@ -36,4 +36,8 @@ This concept is obviously based on the famous [scene](https://www.youtube.com/wa
 
 #### The landscape
 
+# Dev update 02.19.18
+
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue_uml.png)
+
  
