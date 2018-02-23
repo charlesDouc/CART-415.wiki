@@ -36,6 +36,12 @@ This concept is obviously based on the famous [scene](https://www.youtube.com/wa
 
 #### The landscape
 
+I want the world to be vast and empty. My main focus is not to have lots of elements into the scene, but being able to see the entity from about everywhere in the map. At first, I thought of a desert environment, but after some reflexions, I think it would be more interesting to have a rocky one (since the original game of TANKS! is taking place in a desert). Also, I don't want to be cliché with the alien subject, often linked with south States of the USA. 
+
+#### The end scene
+
+For me, it's important for this project to have a unique ending. While my previous experiment with Lights and camera was pretty much n the abstract zone, I want to develop a more narrative field with this concept. I still don't know how it would end, but what is certain is that this prototype will have a beginning and an ending. I have some ideas for how this could happen, however, I want to make more research before writing those down.
+
 # Dev update 02.19.18
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue_uml.png)
