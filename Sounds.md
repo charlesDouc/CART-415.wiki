@@ -30,20 +30,24 @@ Well... Forget about all the ideas above, I kind of ditched them while working o
 
 #### The concept
 
-*Dialogue* is ambitious. I failed again to make a reasonable size project knowing how much time I have to make it. However, I work on things that I want and like to make. Anyway. The concept of *Dialogue* is based around communication. The player controls this little tank that encounters a weird floating object in a vast empty area. This unknown object emit lights and weird noise. When the player came close to it, the object start playing tones and activating spotlight before fleeing away on another part of the map.
+*Dialogue* is ambitious. I failed again to make a reasonable size project knowing how much time I have to make it. However, I work on things that I want and like to make. Anyway. The concept of *Dialogue* is based on communication. The player controls this little tank that encounters a weird floating object in a vast empty area. This unknown object emits lights and weird noise. When the player came close to it, the object start playing tones and activating spotlight before fleeing away on another part of the map.
 
 This concept is obviously based on the famous [scene](https://www.youtube.com/watch?v=S4PYI6TzqYk) of the movie *Close encounters of the third kind* (Steven Spielberg, 1977). Communication between two entities that don't understand each other. That's why the tank would have tools to communicate, and since this project is oriented toward sounds (and part of languages are made from sounds), would be based on music notes. 
 
 #### The landscape
 
-I want the world to be vast and empty. My main focus is not to have lots of elements into the scene, but being able to see the entity from about everywhere in the map. At first, I thought of a desert environment, but after some reflexions, I think it would be more interesting to have a rocky one (since the original game of TANKS! is taking place in a desert). Also, I don't want to be cliché with the alien subject, often linked with south States of the USA. 
+I want the world to be vast and empty. My main focus is not to have lots of elements into the scene, but being able to see the entity from everywhere on the map. At first, I thought of a desert environment, but after some reflexions, I think it would be more interesting to have a rocky one (since the original game of TANKS! is taking place in a desert). Also, I don't want to be cliché with the alien subject, often linked with South States of the USA. 
 
 #### The end scene
 
-For me, it's important for this project to have a unique ending. While my previous experiment with Lights and camera was pretty much n the abstract zone, I want to develop a more narrative field with this concept. I still don't know how it would end, but what is certain is that this prototype will have a beginning and an ending. I have some ideas for how this could happen, however, I want to make more research before writing those down.
+For me, it's important for this project to have a unique ending. While my previous experience with lights and camera was pretty much in the abstract zone, I want to develop a more narrative field with this concept. I still don't know how it would end, but what certain is that this prototype will have a beginning and an ending. I have some ideas for how this could happen, however, I want to do more research before writing that down.
 
 # Dev update 02.19.18
 
+So far so good. I must say though that I'm having a blast right now working on this project and that I probably pass too much time on details. **Anyway**. When I began working on my sad empty scene in Unity, I kind of felt lost on what to do first. That's why one of my first moves was to write down a basic *UML* to guide me on the structure of my game.
+
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue_uml.png)
+
+
 
  
