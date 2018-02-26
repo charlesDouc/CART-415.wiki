@@ -79,3 +79,15 @@ bool analyse (int[] premade) {
 		return same;
 	}
 ```
+
+*The analyse function to see if the entity know a sequence*
+
+Now that the communication is done, I could turn and focus on what my entity will look like. I already liked the way it looked in the rough prototype, but it was made roughly and it was slowing down the application on mac. I first made a super too massive entity that broke my mac so many times. It took me so much time assembling it and felt like a failure when it didn't work after my convert-ion windows/mac. **(figure 1)**.
+
+I decided after that to simplify the object by reducing the number of mesh it was holding. I then opened Blender, modelled and entity, textured it  in Substance Painter and trow it finally in Unity. It worked fantastically **(figure2)**. My fps on mac stayed high and stable. It was perfect, but not on the style. I found that having a rigid and symmetric object broke the flow with the cartoonish style of the original *TANK!*. Beside, I really liked the feel of having tanks popping out and merging together on a sphere. 
+
+I finally decided to look back at my first instance. I simplified it a lot, but still was making my game crash on Mac. In a last hope gesture, I started deleting everything the tanks inside the entity object didn't need. That left most of them with only the turret and the emission inside their canon. However, even if my fps goes down a bit on Mac when the entity is in view, it's stable and fluid. Added some rotation to the *rings* of tank, et voilà! I found the organic, imperfect and tankish looking and feel I wanted for my entity **(figure 3)**.
+
+
+
+
