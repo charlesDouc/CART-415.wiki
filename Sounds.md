@@ -44,10 +44,21 @@ For me, it's important for this project to have a unique ending. While my previo
 
 # Dev update 02.19.18
 
-So far so good. I must say though that I'm having a blast right now working on this project and that I probably pass too much time on details. **Anyway**. When I began working on my sad empty scene in Unity, I kind of felt lost on what to do first. That's why one of my first moves was to write down a basic *UML* to guide me on the structure of my game.
+So far so good. I must say though that I'm having a blast right now working on this project and that I probably pass too much time on details. **Anyway**. When I began working on my sad empty scene in Unity, I kind of felt lost on what to do first. That's why one of my first moves was to write down a basic *UML* to guide me on the structure of my game. Even if I know that my code will get much more complex, I think it's a good lace to start.
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue_uml.png)
 
+Although, I must be honest, I don't know yet how I will be able to write down half of the script that are required for this game. Especially how the two objects will be able to talk and understand each other.
+
+#### The camera
+
+First problem. I want a dynamic and modular camera (since the player would want sometime to look up in the sky to see the entity. I decided to use one of the prefab camera that are in the Unity Standard Assets. At this point I had two options, to go with the free cam or with the multi-porpose one. Two have advantages and inconvenience. The free camera is nice because the player can look around while the tank is moving. Although, it doesn't stick with the tank's back (making the camera really annoying). That's why I decided to go with the multi-porpose camera. It sticks with the back of the tank and I added a script to implement Y orientation depending on the user's mous Y axis. It still not perfect, but it's a start.
+
+#### The tank
+
+Since I want a landscape for this prototype, I decided to use the easy way with creating a terrain where the tank can navigate on it. Sounds easy right? Well once you deactivate its freeze positions, everything looks fine and it's even surprising to see how the tank sticks on the ground without any constrain. Problems come when the tank collides with other objects in the scene. The way its physic works may make it flew in the air like a thunderbird show. I tried to fix it in some way, but did not succeed, and since I don't want to put too much time on the tank movement rather than the sound mechanic, I decided to cheat by putting a reset rotation input for the player. It will change. 
 
 
- 
+
+
+
