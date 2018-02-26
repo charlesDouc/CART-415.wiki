@@ -88,6 +88,8 @@ I decided after that to simplify the object by reducing the number of mesh it wa
 
 I finally decided to look back at my first instance. I simplified it a lot, but still was making my game crash on Mac. In a last hope gesture, I started deleting everything the tanks inside the entity object didn't need. That left most of them with only the turret and the emission inside their canon. However, even if my fps goes down a bit on Mac when the entity is in view, it's stable and fluid. Added some rotation to the *rings* of tank, et voilà! I found the organic, imperfect and tankish looking and feel I wanted for my entity **(figure 3)**.
 
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/dialogue_entities.png)
 
+# The ending and details
 
 
