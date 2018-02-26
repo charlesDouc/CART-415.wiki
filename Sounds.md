@@ -58,7 +58,22 @@ First problem. I want a dynamic and modular camera (since the player would want 
 
 Since I want a landscape for this prototype, I decided to use the easy way with creating a terrain where the tank can navigate on it. Sounds easy right? Well once you deactivate its freeze positions, everything looks fine and it's even surprising to see how the tank sticks on the ground without any constrain. Problems come when the tank collides with other objects in the scene. The way its physic works may make it flew in the air like a thunderbird show. I tried to fix it in some way, but did not succeed, and since I don't want to put too much time on the tank movement rather than the sound mechanic, I decided to cheat by putting a reset rotation input for the player. It will change. 
 
+# The Entity 02.23.18
 
+While working on building my game and write down some script. I used a giant black sphere to represent the entity. I didn't want to focus too much on the design before finishing writing the mechanic. That last one took me some time to make it work, but now, its completed. I must say that since my begins with scripting last year, this has been the most complex mechanic that I needed to build. 
 
+The communication works like that. The tank has 8 notes that he can play (do/1, ré/2, mi/3, fa/4, sol/5, la/6, si/7 and do/8). If the player is near the entity, this one will emit a small sound that gives feedback to the player that it is listening him. Amazing. Now, the player's next 6 notes will be recorded and sent to the entity object as an array. The entity will analyse this last array and see if it understand it by comparing it to known sequences. A sequence looks like that : {1, 3, 2, 5, 6, 7,}. If the entity knows it, it will answer the player and do something relevant. If not, it will emit a random noise and fly somewhere else on the map.
 
-
+`bool analyse (int[] premade) {`
+`		// create a bool and set it true`
+`		bool same = true;`
+`		// Compare the player sequence with any premade`
+`		for (int i = 0; i < m_playerSequence.Length; i++) {`
+`			// If at one point a value are not the same, change the bool to false`
+`			if (m_playerSequence [i] != premade [i]) {`
+`				same = false;`
+`			}`
+`		}`
+`		// Return the result of the analyse`
+`		return same;`
+`	}`
