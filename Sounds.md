@@ -64,16 +64,18 @@ While working on building my game and write down some script. I used a giant bla
 
 The communication works like that. The tank has 8 notes that he can play (do/1, ré/2, mi/3, fa/4, sol/5, la/6, si/7 and do/8). If the player is near the entity, this one will emit a small sound that gives feedback to the player that it is listening him. Amazing. Now, the player's next 6 notes will be recorded and sent to the entity object as an array. The entity will analyse this last array and see if it understand it by comparing it to known sequences. A sequence looks like that : {1, 3, 2, 5, 6, 7,}. If the entity knows it, it will answer the player and do something relevant. If not, it will emit a random noise and fly somewhere else on the map.
 
-`bool analyse (int[] premade) {`
-`		// create a bool and set it true`
-`		bool same = true;`
-`		// Compare the player sequence with any premade`
-`		for (int i = 0; i < m_playerSequence.Length; i++) {`
-`			// If at one point a value are not the same, change the bool to false`
-`			if (m_playerSequence [i] != premade [i]) {`
-`				same = false;`
-`			}`
-`		}`
-`		// Return the result of the analyse`
-`		return same;`
-`	}`
+```csharp
+bool analyse (int[] premade) {
+		// create a bool and set it true
+		bool same = true;
+		// Compare the player sequence with any premade
+		for (int i = 0; i < m_playerSequence.Length; i++) {
+			// If at one point a value are not the same, change the bool to false
+			if (m_playerSequence [i] != premade [i]) {
+				same = false;
+			}
+		}
+		// Return the result of the analyse
+		return same;
+	}
+```
