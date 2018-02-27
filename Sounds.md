@@ -70,7 +70,8 @@ bool analyse (int[] premade) {
 		bool same = true;
 		// Compare the player sequence with any premade
 		for (int i = 0; i < m_playerSequence.Length; i++) {
-			// If at one point a value are not the same, change the bool to false
+			// If at one point a value are not the same, 
+                        // change the bool to false
 			if (m_playerSequence [i] != premade [i]) {
 				same = false;
 			}
