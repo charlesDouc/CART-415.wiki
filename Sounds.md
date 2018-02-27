@@ -127,7 +127,9 @@ In fact in the whole hour, my computer was always in use, but I only had 3 play 
 
 Only my last play-tester saw the end. He took so much time to find the meaning of the puzzle that I kind of felt bad to say to him, "Sorry! Better chance next time!" Someone mentioned me that they don't know if it's a negative answer or a positive one when the entity is doing some random noises. Which is understandable. I should do something clearly negative with the random noises (maybe with heavy noises).
 
-I got a lot of good reactions toward the style of the game. That felt good at the beginning only to note down after-all that I didn't really have feedback on the core mechanic. I think since my game says nothing on how to communicate with the entity, it's hard to understand properly the mechanic as I do. 
+I got a lot of good reactions toward the style of the game. That felt good at the beginning only to note down after-all that I didn't really have feedback on the core mechanic. I think since my game says nothing on how to communicate with the entity, it's hard to understand properly the mechanic as I do.
+
+Overall, it was a good play-testing session. On a more ironic aspect, I found funny that while the play testers tried my game, they often talked with each other in Danish. Leaving me not understanding the meaning of their conversations. I thought the situation reflected in some way the one that I illustrated in my game, making some inception effect!
 
 #### What's next
 
