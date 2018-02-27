@@ -109,7 +109,7 @@ I really like the end scene. It's a mix of lights and music at the same time. If
 
 This is something I got obsessed with and that nobody will really try. But the moment you know about it, it's fantastic. I put into the entity script some pre-made sequence that if the player do, the entity will respond and stay at the same (will not flee, but will re-listen to a new player sequence). Basically, I've pick some songs that you can do on a simple phone dialler. For instance, if you start the song happy birthday (1-1-2-1-4-3), the entity will continue the song. I've set a list of song sequence that the entity understand. My personal favorite is the Darth Vader theme from Star Wars (find it!). I passed too much time playing the game and only stay close to the entity, playing songs and wait for him to complete them.
 
-# Conclusion
+# Conclusion 02.26.18
 
 This has been a journey. It was a real challenge to me since I never really played with sounds in Unity a part from only doing the Play() function. It was also a weird idea to decide to make all the sounds in the game (unless the ambiance sound in the main scene and the song in the end scene). I don't know if I have to be ashamed of making all my sound in **Garage Band** on my computer's keyboard? Anyway, it was fun going playing tones and trying to figured out what notes sounds better (trowing me back in my childhood when I practiced music).
 
