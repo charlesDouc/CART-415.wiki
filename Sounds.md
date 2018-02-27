@@ -113,7 +113,7 @@ This is something I got obsessed with and that nobody will really try. But the m
 
 This has been a journey. It was a real challenge to me since I never really played with sounds in Unity apart from only doing the Play() function. It was also a weird idea to decide to make all the sounds in the game (unless the ambiance sound in the main scene and the song in the end scene). I don't know if I have to be ashamed of making all my sound in **Garage Band** on my computer's keyboard. Anyway, it was fun going to play tones and trying to figure out what note sounds better (throwing me back in my childhood when I practised music).
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/fullProtype_dialogue.png)
 
 Will you like *Dialogue*? I don't know. Maybe. I think for someone who don't understand the language of the entity, this will be a frustrating journey, but for me, I don't know. Maybe I like it because I had a drastic change of language environment last year and felt a little bit in the unknown. It's weird. I'm kind of scared of letting other people playing the game and watch them falling to communicate with the entity again and again. But at the same time, that's the point of my game. Trying until you get it. 
 
