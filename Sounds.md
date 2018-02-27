@@ -103,7 +103,7 @@ To be able to learn the secret sequence, I placed under each entity flee positio
 
 I really like the end scene. It's a mix of lights and music at the same time. If you make it there, enjoy the show. I passed a lot of time polishing this scene, knowing that only a little percentage of the players would get there. I've heard somewhere that triple A video games today put more time and efforts at the beginning of a game than the end, because not 100% of the players will get there (I really **DON'T** remember where I read about that. Sorry, will try to find the reference). I think it's a shame. Players deserve better ending than a full-action beginning. After all, they went through all your games. The least you can do is to say thank you with an interesting ending. Anyway. I'm actually working on a project around this idea, but that's off topic. Getting back on track, I wanted my ending of *Dialogue* to be a personal message from the entity. Like if the end notes sequence is a memory, a confession, a proof or simply an emotion. The entity will bring you to a place to show you something about what happened? Or will happen? Hint hint. If you see this scene while playing, congratulations, you did it. And once there, try to communicate again with the entity, just to see what's happening.
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/dialogue_ending.png)
 
 #### Pre-made tones
 
@@ -123,7 +123,7 @@ Oh boy. That was something! Before getting into it, I must say that my game can'
 
 In fact in the whole hour, my computer was always in use, but I only had 3 play testers. Which is not a lot, but enough to understand the major problems of the game. First of all, the puzzle. It's too abstract. Nobody figured it and even my last play tester (who passed a really long time just wandering in the map to find each clue) didn't get it. I want the puzzle to be difficult, but not impossible. I should put something right at the beginning to explain a little more about the mechanic (in the environment tho, not with a UI text saying what is what).
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/dialogue_puzzles.png)
 
 Only my last play-tester saw the end. He took so much time to find the meaning of the puzzle that I kind of felt bad to say to him, "Sorry! Better chance next time!" Someone mentioned me that they don't know if it's a negative answer or a positive one when the entity is doing some random noises. Which is understandable. I should do something clearly negative with the random noises (maybe with heavy noises).
 
