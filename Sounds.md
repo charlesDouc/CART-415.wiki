@@ -60,7 +60,7 @@ Since I want a landscape for this prototype, I decided to use the easy way with 
 
 # The Entity 02.23.18
 
-While working on building my game and write down some script. I used a giant black sphere to represent the entity. I didn't want to focus too much on the design before finishing writing the mechanic. That last one took me some time to make it work, but now, its completed. I must say that since my begins with scripting last year, this has been the most complex mechanic that I needed to build. 
+While working on building my game and write down some script. I used a giant black sphere to represent the entity. I didn't want to focus too much on the design before finishing writing the mechanic. That last one took me some time to make it work, but now, its completed. I must say that since my begins with scripting last year, this has been the most complex mechanic that I needed to build. However, it just helped me confirm that I enjoy passing many hours in a row just looking at coloured and well organized text. 
 
 The communication works like that. The tank has 8 notes that he can play (do/1, ré/2, mi/3, fa/4, sol/5, la/6, si/7 and do/8). If the player is near the entity, this one will emit a small sound that gives feedback to the player that it is listening him. Amazing. Now, the player's next 6 notes will be recorded and sent to the entity object as an array. The entity will analyse this last array and see if it understand it by comparing it to known sequences. A sequence looks like that : {1, 3, 2, 5, 6, 7,}. If the entity knows it, it will answer the player and do something relevant. If not, it will emit a random noise and fly somewhere else on the map.
 
@@ -91,6 +91,54 @@ I finally decided to look back at my first instance. I simplified it a lot, but 
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/dialogue_entities.png)
 
-# The ending and details
+# The ending and details 02.25.18
 
+Once the basic mechanics done, I started to get into the meaning and narrative stuff. As I mentioned in my rough prototype entry, I want to have an ending with this game. I don't find it rewarding and fair for the player if he's been struggling to communicate with the entity, without really having an outcome from the dialogue. However, I don't wanted to have an ending too easy to get. After all, communication between two individual that don't understand each other needs some time to work. That's when I decided to have an ending notes sequence. A specific arrangement that will trigger the end scene. 
+
+#### The puzzle
+
+To be able to learn the secret sequence, I placed under each entity flee position a clue to resolve the enigma. I also stylized each clue with some scenery that is linked to the narrative (I won't say much on the narrative for now). **Solving the puzzle require long distance travel, illustrating how hard it can be to learn a language**. I won't say the puzzle answer here, but I'm assuming a very little number of player will go all the way through it. I'm guessing they will get annoyed of not understanding what the entity wants. Which, in my point of view, do reflect the difficulty to communicate with someone that don't speak the same language.
+
+#### The end
+
+I really like the end scene. It's a mix of lights and music at the same time. If you make it there, enjoy the show. I passed a lot of time polishing this scene, knowing that only a little pourcentage of the players would get there. I've heard somewhere that triple A video games today put more time and efforts on the beginning of a game than the end, because not 100% of the players will get there (I really **DON'T** remember where I read about that. Sorry, will try to find the reference). I think it's a shame. Players deserve better ending than a full action beginning. After all, they went through all your game. The least you can do is to say thank you with an interesting ending. Anyway. I'm actually working on a project around this idea, but that's off topic. Getting back on track, I wanted my ending of *Dialogue* to be more personal from the entity. Like if the end notes sequence is a memory, a confession, a proof or simply an emotion. The entity will bring you to a place to show you something about what happened? or will happen? Hint hint. If you see this scene while playing, congratulation, you make did it. And once there, try to communicate again with the entity, just to see what's happening.
+
+![]()
+
+#### Pre-made tones
+
+This is something I got obsessed with and that nobody will really try. But the moment you know about it, it's fantastic. I put into the entity script some pre-made sequence that if the player do, the entity will respond and stay at the same (will not flee, but will re-listen to a new player sequence). Basically, I've pick some songs that you can do on a simple phone dialler. For instance, if you start the song happy birthday (1-1-2-1-4-3), the entity will continue the song. I've set a list of song sequence that the entity understand. My personal favorite is the Darth Vader theme from Star Wars (find it!). I passed too much time playing the game and only stay close to the entity, playing songs and wait for him to complete them.
+
+# Conclusion
+
+This has been a journey. It was a real challenge to me since I never really played with sounds in Unity a part from only doing the Play() function. It was also a weird idea to decide to make all the sounds in the game (unless the ambiance sound in the main scene and the song in the end scene). I don't know if I have to be ashamed of making all my sound in **Garage Band** on my computer's keyboard? Anyway, it was fun going playing tones and trying to figured out what notes sounds better (trowing me back in my childhood when I practiced music).
+
+![]()
+
+Will you like *Dialogue*? I don't know. Maybe. I think for someone who don't understand the language of the entity, this will be a frustrating journey, but for me, I don't know. Maybe I like it because I had a drastic change of language environment last year and felt a little bit in the unknown. It's weird. I'm kind of scared of letting other people playing the game and watch them falling to communicate with the entity again and again. But at the same time, that's the point of my game. Trying until you get it. 
+
+#### The play-testers
+
+Oh boy. That was something! Before getting into it, I must say that my game can't be played in a single 5 minutes seance (15 minutes at least if you want to solve the puzzle). So even before having a play-tester set at my computer, I already kind of felt bad. Picturing that the guests would probably want to see other games than mine and from that fact, won't get the point or won't try. Just hoping that this would end soon.
+
+In fact in the whole hour, my computer was always in use, but I only had 3 play-testers. Which is not a lot, but enough to understand the major problems about the game. First of all, the puzzle. It's too abstract. Nobody figured it and even my last play-tester (who passed a really long time just wandering in the map to find each clue) didn't get it. I want the puzzle to be difficult, but not impossible. I should put something right at the beginning to explain a little more about the mechanic (in the environment tho, not with a UI text saying what is what).
+
+![]()
+
+Only my last play-tester saw the end. He took so much time to find the meaning of the puzzle that I kind of felt bad to say to him "Sorry! Better chance next time!". Someone mentioned me that they don't know if it's a negative answer or a positive one when the entity is doing some random noises. Which is understandable. I should make something clearly negative with the random noises (maybe with heavy noises).
+
+I got a lot of good reactions toward the style of the game. That felt good at the beginning only to note down after-all that I didn't really had feedback on the core mechanic. I think since my game tells nothing on how to communicate with the entity, it's hard to understand properly the mechanic as I do. 
+
+#### What's next
+
+I think my job with *Dialogue* is not over. I want to tweak some elements to help guide the player on what to do. I probably let to much white space between the mechanic and the players. I need to link them now. The game is totally playable in the current state, but I'll make an update this week. It will get over those points: 
+* Visibility of the mechanic
+* Add some bit of scenary to help guiding the player
+* Simplify the puzzle
+* Modify the random noises
+* If I have time, I'll fix the collision with objects and the tank
+
+That's it for now. Hope you'll like it. That was **Dialogue**.
+
+Enjoy.
 
