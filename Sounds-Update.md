@@ -21,3 +21,4 @@ For this first update, I fixed a lot of little bugs and added some details to th
 * Added a free Y rotation to the camera with the Mouse X input
 * Modified random noises
 * Readjust the terrain relief in some places
+* Created a Windows build
