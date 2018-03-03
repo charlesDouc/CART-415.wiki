@@ -11,14 +11,16 @@ When Bowman finally arrives at the destination (a bedroom of course!), he sees h
 
 ## Games
 
-* Irrational Games, [*Bioschock - Shotgun scene*](https://www.youtube.com/watch?v=8WcVZ4NLOjk)
+* From Software, [*Dark Souls Series*](https://en.bandainamcoent.eu/dark-souls/)
 
-Near the beginning of the game, the player locates in a room a shotgun on the floor, a useful weapon that help you find your way in the ruins of Rapture. However, the moment you seize it, all the lights around you shut down and a spotlight appears over the player. You can hear footsteps and enemies in the shadows surrounding you without knowing from where they will emerge. The scene doesn't take long to complete, but it brilliantly set the mood and ambiance for your unwitting visit in Rapture.
+One of my favourite series of video games. The story of those games can be abstract to the player who does the game without taking attention to its surroundings. Indeed, Dark Souls games use details in the environment and description of objects to tell narratives. It's the player's job to link all the clues to build the story and the lore of the world. The developers stay quiet about the story of their games, so nothing is really certain. All is theories and speculations. People like me who are interested in those kinds of hidden narratives are often captivated by the theory of other players like [VaatiVidya](https://www.youtube.com/channel/UCe0DNp0mKMqrYVaTundyr9w), who analyzed each description and look closely to the scenery to find out some clues about the story.
 
-* Polytron Corporation, [*Fez*](http://fezgame.com)
+* My work, [*Typograzoo*](https://www.youtube.com/watch?v=o3TwD0hZYfs)
 
-One of my favourite games. In this old school 2D platformer, the player controls Gomez, a little character that acquire a magical fez. The red hat grant Gomez to navigate in a kind of 3D environment by changing the 2D perspective of the camera on four axes. This camera effects help the player unveils and reach a new path to go forward in the game and grab some collectible.
+I think this project of mine is strongly linked with the subject of this project. Typograzoo is a zoo with letters and typographic elements in a cage instead of animals. It was odd to create the mesh of every letter inside blender before exporting them into Unity, since the engine uses text mostly on canvas only (UI). Each part of the zoo represent a group of letters or symbols. In the consonants zone, letter meshes are merged together to create a beastly shape that could be linked to actual living animal. My main objective was to make my letter shapes look almost alive. 
 
-* Remedy Entertainment, [*Alan Wake*](http://www.alanwake.com)
+* Bandai Namco, [*Little Nightmares*](https://en.bandainamcoent.eu/little-nightmares/)
 
-In this action/thriller game, the player incarnates Alan Wake in a Stephen King like adventure where he needs to survive dark places infested with shadowy enemies. Even if he is armed with different classic weapons (pistol, shotgun, etc.), his torchlight is almost more important than the rest. In fact, all enemies need to be affected by a beam of light before being harmed by any weapons. Another interesting function of lights is the safe zones, usually perceptible by a street lamp or other bright light source.
+Another game that put a lot of details into it's scenery to help the player understanding the story of the game. Little Nightmares is happening on a boat and have some really disturbing foes who are going to run and search after you. One scene, I'll call it the [Shoes scene](https://www.youtube.com/watch?v=elwyl_xLqPI), let the player navigate in a sea of shoes. It's a weird moment when you try to find your way in the many shoes meshed (that act more like particules), while you're being chased away by "something" under you. Even if you don't see your foe in this scene, that doesn't mean there are no pressure. 
+
+A similar scene, in my opinion, is in Amnesia: The dark descent. The part in the [water level](https://www.youtube.com/watch?v=mXydcJ6JOlg), when you're begin to be chased when you walk in it, gives you the same feeling of being chased by the unknown.  
