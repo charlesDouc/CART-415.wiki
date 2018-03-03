@@ -2,11 +2,13 @@
 
 ## Movies
 
-* Stanley Kubrick, [*2001: A Space Odyssey - End scenes*](https://www.youtube.com/watch?v=ou6JNQwPWE0)
+* Christopher Nolan, [*Inception*](https://www.youtube.com/watch?v=ou6JNQwPWE0)
 
-I don't need to present this movie. At the end of Kubrick's masterpiece, when Bowman travels through deep space, the spectators witness a near 10 minutes of colourful lights and movement, representing space travel. The camera catches weird light formation and close up of the eye of Bowman. 
+Inception is good for deforming environment. After all, everything is happening into a dream. Often creating the illusion that they called paradox, only visible from a point of view (somehow really similar to the mechanic of the game [Monument Valley](https://www.youtube.com/watch?v=wC1jHHF_Wjo). Another focus in the movie is the spinning top, telling if you're dreaming or not. This object even has the role of being the last images of the movie and creating a lot of theories on the conclusion of the story.
 
-When Bowman finally arrives at the destination (a bedroom of course!), he sees himself in different ages. What is interesting in this scene is the play of the camera. Each time the actor observes himself in another age, he becomes that future portrait. Until death. And reborn. Creating an ellipsis effect in time.  
+* Wes Anderson, any of his movies really
+
+This director is really good to build the scenery in his movies. Every object and details are placed with precision to create the best effect on the screen. Even if it has a lot to do with camera positions and view, Anderson often uses symmetry and centre line to create environments. Just look at this [clip](https://vimeo.com/89302848) to see how everything on screen is calculated. Nothing is there without reason. Every object serve the function, in my opinion, to fill and organized his shots. 
 
 
 ## Games
@@ -21,6 +23,6 @@ I think this project of mine is strongly linked with the subject of this project
 
 * Bandai Namco, [*Little Nightmares*](https://en.bandainamcoent.eu/little-nightmares/)
 
-Another game that put a lot of details into it's scenery to help the player understanding the story of the game. Little Nightmares is happening on a boat and have some really disturbing foes who are going to run and search after you. One scene, I'll call it the [Shoes scene](https://www.youtube.com/watch?v=elwyl_xLqPI), let the player navigate in a sea of shoes. It's a weird moment when you try to find your way in the many shoes meshed (that act more like particules), while you're being chased away by "something" under you. Even if you don't see your foe in this scene, that doesn't mean there are no pressure. 
+Another game that put a lot of details into its scenery to help the player understanding the story of the game. Little nightmares are happening on a boat and have some really disturbing foes who are going to run and search after you. One scene, I'll call it the [Shoes scene](https://www.youtube.com/watch?v=elwyl_xLqPI), let the player navigate in a sea of shoes. It's a weird moment when you try to find your way in many shoes meshed (that act more like particles), while you're being chased away by "something" under you. Even if you don't see your foe in this scene, that doesn't mean there is no pressure. 
 
-A similar scene, in my opinion, is in Amnesia: The dark descent. The part in the [water level](https://www.youtube.com/watch?v=mXydcJ6JOlg), when you're begin to be chased when you walk in it, gives you the same feeling of being chased by the unknown.  
+A similar scene, in my opinion, is in *Amnesia: The dark descent*. The part of the [water level](https://www.youtube.com/watch?v=mXydcJ6JOlg), when you're beginning to be chased when you walk in it, gives you the same feeling of being chased by the unknown.  
