@@ -2,3 +2,11 @@
 
 # Ideas 03.04.18
 
+#### The war from above
+
+In this idea, the player plays as the general tank. On top of a hill. In the comfort. Watching an active war on the battlefield bellow. He can do multiple of interactions with his surroundings that have no links or impact with what is going on in the main conflict. Maybe he can also see from the other side, the general of the enemy team (and maybe talk in a way with?). This concept put in front violence I think and how TANKS! is yet again, another game that uses violent context for no real reason apart of shooting each other.
+
+#### Discovery
+
+A team of tanks set their "feet" in an unknown place for the same time. After doing some exploration, they come across other entities. Being the one with the weapons, the player has the choice how they want to interact with those entities. Being violent, or go to try to live in peace with this new species. A concept that would use a lot of scenery elements to make the environment looks alive and unique. It would be nice to have the player being followed by a couple of other tanks. Like if you're the leader of a clan. 
+
