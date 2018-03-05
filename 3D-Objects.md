@@ -16,7 +16,10 @@ Well, the title says it. It's a museum exposing all 3D models with explanations 
 
 #### Tank's house
 
-More like an exploration game. You are exploring an environment that his, your house. A home for a tank family. It seems like an easy idea at first, but honestly what could it look like? Everything, every object or tools would need to be rethought with the idea of how a tank would use it (stairs, toilets, sofas, bed...). How a kitchen  or a living room would function in that universe. I have always been interested in the functions of architecture and the impact it has on the people interacting with their environment. Probably an over scope concept since this would need a lot of thinking before actually beginning with the modelling.  
+More like an exploration game. You are exploring an environment that his, your house. A home for a tank family. It seems like an easy idea at first, but honestly what could it look like? Everything, every object or tools would need to be rethought with the idea of how a tank would use it (stairs, toilets, sofas, bed...). How a kitchen  or a living room would function in that universe. I have always been interested in the functions of architecture and the impact it has on the people interacting with their environment. Probably an over scope concept since this would need a lot of thinking before actually beginning with the modelling.
+
+#### Invasion
+
+I don't know my idea are pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of military or conflicts. It's unbreakable, it's huge and it's terrifying. In real life of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I'm not sure about this idea. It seems dark and has too much of moral sense into it. I don't know.
 
 # Rough prototype 03.05.18
-
