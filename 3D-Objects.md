@@ -24,4 +24,6 @@ I don't know my idea is pivoting around the war theme, but this is another one. 
 
 # Rough prototype 03.05.18
 
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/contact_roughPrototype.png)
+
 Before to get into anything, I wanted to be clear on something. Even if my brainstorm looks 
