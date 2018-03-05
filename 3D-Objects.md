@@ -13,3 +13,7 @@ A team of tanks set their "feet" in an unknown place for the same time. After do
 #### Tanks Museum
 
 Well, the title says it. It's a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in terms of gameplay). I already see how I could divide the museum in different sections (environment, nature, buildings and, of course, thanks). Creating also a narrative around all those models via the description under each subject. However, this would maybe break the flow of the work I've done so far with the TANKS! project. I find the idea hilarious, but don't think it would be appropriate with the type of work I'm trying to have in this class. 
+
+#### Tank's house
+
+More like an exploration game. You are exploring an environment that his, your house. A home for a tank family. It seems like an easy idea at first, but honestly what could it look like? Everything, every object or tools would need to be rethought with the idea of how a tank would use it (stairs, toilets, sofas, bed...). How a kitchen  or a living room would function in that universe. I have always been interested in the functions of architecture and the impact it has on the people interacting with their environment. Probably an over scope concept since this would need a lot of thinking before actually beginning with the modelling.  
