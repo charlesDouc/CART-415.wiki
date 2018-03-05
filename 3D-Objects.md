@@ -12,4 +12,4 @@ A team of tanks set their "feet" in an unknown place for the same time. After do
 
 #### Tanks Museum
 
-Well, the title says it. It's a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in term of gameplay). 
+Well, the title says it. It's a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in term of gameplay). I already see how I could divide the museum in different section (environment, nature, buildings and of course, tanks). Creating also a narrative around all those models via the description under each subjects.
