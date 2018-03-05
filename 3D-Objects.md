@@ -10,3 +10,6 @@ In this idea, the player plays as the general tank. On top of a hill. In the com
 
 A team of tanks set their "feet" in an unknown place for the same time. After doing some exploration, they come across other entities. Being the one with the weapons, the player has the choice how they want to interact with those entities. Being violent, or go to try to live in peace with this new species. A concept that would use a lot of scenery elements to make the environment looks alive and unique. It would be nice to have the player being followed by a couple of other tanks. Like if you're the leader of a clan. 
 
+#### Tanks Museum
+
+Well, the title says it. It's a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in term of gameplay). 
