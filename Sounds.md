@@ -1,6 +1,6 @@
 *Before getting into it, I must confess that I don’t find interesting the type of game that TANKS! tries to be. I notice the game **blend** and **déjà vu** without having any particular eye candy features. My goal in this project (as for all other assignments this semester) is to **dissemble** TANKS! and transform the game in something completely different and exploiting new mechanics to create (or test) a **unique** user experience.*
 
-# Ideas 02.05.18
+# Ideas // 02.05.18
 
 #### Tank orchestra
 
@@ -22,7 +22,7 @@ Like in the bat vision idea, the player will navigate in a dark environment. His
 
 Having a **Guitar Hero** type of game, with tanks. I guess I can see a rhythm game made with tanks assets (having to shoot a precise moment). You could have 3 different "notes", each attributes to an angle from the hero tank's canon (up, middle, down). I picture the scene with the main tank on the left, and enemy tank going toward the player from the right in 3 different lines. When the enemy tanks/notes crossed a line, the player can shoot them, making a musical sound when the tank explodes. This can result in weird musical arrangement and can sometimes create something unique or just sound like a cacophony.
 
-# Rough prototype 02.12.18
+# Rough prototype // 02.12.18
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/dialogue.png)
 
@@ -42,7 +42,7 @@ I want the world to be vast and empty. My main focus is not to have lots of elem
 
 For me, it's important for this project to have a unique ending. While my previous experience with lights and camera was pretty much in the abstract zone, I want to develop a more narrative field with this concept. I still don't know how it would end, but what certain is that this prototype will have a beginning and an ending. I have some ideas for how this could happen, however, I want to do more research before writing that down.
 
-# Dev update 02.19.18
+# Dev update // 02.19.18
 
 So far so good. I must say though that I'm having a blast right now working on this project and that I probably pass too much time on details. **Anyway**. When I began working on my sad empty scene in Unity, I kind of felt lost on what to do first. That's why one of my first moves was to write down a basic *UML* to guide me on the structure of my game. Even if I know that my code will get much more complex, I think it's a good lace to start.
 
@@ -91,7 +91,7 @@ I finally decided to look back at my first instance. I simplified it a lot, but 
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/dialogue_entities.png)
 
-# The ending and details 02.25.18
+# The ending and details // 02.25.18
 
 Once the basic mechanics done, I started to get into the meaning and narrative stuff. As I mentioned in my rough prototype entry, I want to have an ending with this game. I don't find it rewarding and fair for the player if he's been struggling to communicate with the entity, without really having an outcome from the dialogue. However, I don't want to have an ending too easy to get. After all, communication between two individuals that don't understand each other needs some time to work. That's when I decided to have an ending notes sequence. A specific arrangement that will trigger the end scene. 
 
@@ -109,7 +109,7 @@ I really like the end scene. It's a mix of lights and music at the same time. If
 
 This is something I got obsessed with and that nobody will really try. But the moment you know about it, it's fantastic. I put into the entity script some premade sequence that if the player does, the entity will respond and stay at the same (will not flee, but will re-listen to a new player sequence). Basically, I've picked some songs that you can do on a simple phone dialler. For instance, if you start the song happy birthday (1-1-2-1-4-3), the entity will continue the song. I've set a list of song sequence that the entity understand. My favourite is the Darth Vader theme from Star Wars (find it!). I passed too much time playing the game and only stay close to the entity, playing songs and wait for him to complete them.
 
-# Conclusion
+# Conclusion // 02.26.18
 
 This has been a journey. It was a real challenge to me since I never really played with sounds in Unity apart from only doing the Play() function. It was also a weird idea to decide to make all the sounds in the game (unless the ambiance sound in the main scene and the song in the end scene). I don't know if I have to be ashamed of making all my sound in **Garage Band** on my computer's keyboard. Anyway, it was fun going to play tones and trying to figure out what note sounds better (throwing me back in my childhood when I practised music).
 
