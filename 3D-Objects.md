@@ -8,22 +8,38 @@ In this idea, the player plays as the general tank. On top of a hill. In the com
 
 #### Discovery
 
-A team of tanks set their "feet" in an unknown place for the same time. After doing some exploration, they come across other entities. Being the one with the weapons, the player has the choice how they want to interact with those entities. Being violent, or go to try to live in peace with this new species. A concept that would use a lot of scenery elements to make the environment looks alive and unique. It would be nice to have the player being followed by a couple of other tanks. Like if you're the leader of a clan. 
+A team of tanks set their “feet” in an unknown place for the same time. After doing some exploration, they come across other entities. Being the one with the weapons, the player has the choice how they want to interact with those entities. Being violent, or go to try to live in peace with this new species. A concept that would use a lot of scenery elements to make the environment looks alive and unique. It would be nice to have the player being followed by a couple of other tanks. Like if you’re the leader of a clan. 
 
 #### Tanks Museum
 
-Well, the title says it. It's a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in terms of gameplay). I already see how I could divide the museum in different sections (environment, nature, buildings and, of course, thanks). Creating also a narrative around all those models via the description under each subject. However, this would maybe break the flow of the work I've done so far with the TANKS! project. I find the idea hilarious, but don't think it would be appropriate with the type of work I'm trying to have in this class. 
+Well, the title says it. It’s a museum exposing all 3D models with explanations on each of them. Players can navigate them in first person view (so really different from the original game in terms of gameplay). I already see how I could divide the museum in different sections (environment, nature, buildings and, of course, thanks). Creating also a narrative around all those models via the description under each subject. However, this would maybe break the flow of the work I’ve done so far with the TANKS! project. I find the idea hilarious, but don’t think it would be appropriate with the type of work I’m trying to have in this class. 
 
-#### Tank's house
+#### Tank’s house
 
 More like an exploration game. You are exploring an environment that his, your house. A home for a tank family. It seems like an easy idea at first, but honestly what could it look like? Everything, every object or tools would need to be rethought with the idea of how a tank would use it (stairs, toilets, sofas, bed...). How a kitchen  or a living room would function in that universe. I have always been interested in the functions of architecture and the impact it has on the people interacting with their environment. Probably an over scope concept since this would need a lot of thinking before actually beginning with the modelling.
 
 #### Invasion
 
-I don't know my idea is pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of the military or conflicts. It's unbreakable, it's huge and it's terrifying. In real life, of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I'm not sure about this idea. It seems dark and has too much of a moral sense into it. I don't know.
+I don’t know my idea is pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of the military or conflicts. It’s unbreakable, it’s huge and it’s terrifying. In real life, of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I’m not sure about this idea. It seems dark and has too much of a moral sense into it. I don’t know.
 
 # Rough prototype 03.05.18
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/contact_roughPrototype.png)
 
-Before to get into anything, I wanted to be clear on something. Even if my brainstorm looks 
+Before getting into anything, I wanted to be clear on something. My brainstorm presents some detach idea from what I worked so far on this project, but those are mainly to represent a mechanic. At this moment, it’s important to me to connect all my iterations of TANKS! together. I’m trying since the first game to give some kind of narrative to my games, and I think linking all of them together will be interesting and will help me structure a more obvious narrative. The way I’m they’ll be the link will be discussed in detail in a later entry. 
+
+#### Exploration
+
+*Contact* will be a game of exploration and discovery. A group of tanks land in a strange landscape. The player incarnates one of them after many others already got there. At this point the game begins, and the player is free to do what he wants. Of course, the player is not alone in this world. Other tanks like him are wandering on the map, searching for something. An unknown civilization is also living in this environment. Players can visit the wards structures, and meet with its occupant. What the player chooses to do for interaction is up to him.
+
+#### Decisions
+
+Even if this game will be more focusing on the exploration, the way the player interact with the world is up to him. In this game, and this iteration only, the player will be able to shoot. However, the population here is not hostile, yet... If the player tries to follow them or to understand their logic, maybe he will learn something or progress in the game. If he decides to be aggressive and shoot the occupants, he will have the bad surprise of turning all occupants hostile. The reaction will be as spontaneous as the action of shooting. That means, even if shooting is allowed, it became something that is punishing and then, not relevant for the player to use.
+
+#### What’s the point
+
+So if the shooting mechanic is not useful in the game, why keeping it? Well, because I want this world to be adaptive in a way to the player’s action. Not only shooting will turn the occupants hostile. Other actions will put the player in a delicate situation. In this iteration, the player can end up dying pretty quickly. Although, when the game restart from the beginning, you are controlling a different tank (different number on it). The capsule that brought you there, also has a different number. What makes it adaptive is that you can see the other tanks that you controlled, destroyed on the ground, and see the other capsules lying there on the landing spot. I think it would be nice to let the world have marks of the player’s actions. And I found it an interesting way to teach the player from his errors.
+
+#### Next step
+
+Before going any further, I want to sit down and elaborate a decent narrative system that will also be used n my final project. I’ll discuss here only what is linked with this game, but I think it’s important at this point to have the general flow of my story while thinking of how it will be reflected in my other iterations. Or as I should start called them, phases, since they will be at the end all parts of the same game.
