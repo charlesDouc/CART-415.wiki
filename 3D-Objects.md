@@ -43,3 +43,5 @@ So if the shooting mechanic is not useful in the game, why keeping it? Well, bec
 #### Next step
 
 Before going any further, I want to sit down and elaborate a decent narrative system that will also be used n my final project. I’ll discuss here only what is linked with this game, but I think it’s important at this point to have the general flow of my story while thinking of how it will be reflected in my other iterations. Or as I should start called them, phases, since they will be at the end all parts of the same game.
+
+# Narration 03.09.18
