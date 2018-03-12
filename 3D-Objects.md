@@ -1,6 +1,6 @@
 *Before getting into it, I must confess that I don’t find interesting the type of game that TANKS! tries to be. I notice the game **blend** and **déjà vu** without having any particular eye candy features. My goal in this project (as for all other assignments this semester) is to **dissemble** TANKS! and transform the game in something completely different and exploiting new mechanics to create (or test) a **unique** user experience.*
 
-# Ideas 03.04.18
+# Ideas // 03.04.18
 
 #### The war from above
 
@@ -22,7 +22,7 @@ More like an exploration game. You are exploring an environment that his, your h
 
 I don’t know my idea is pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of the military or conflicts. It’s unbreakable, it’s huge and it’s terrifying. In real life, of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I’m not sure about this idea. It seems dark and has too much of a moral sense into it. I don’t know.
 
-# Rough prototype 03.05.18
+# Rough prototype // 03.05.18
 
 ![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/contact_roughPrototype.png)
 
@@ -44,4 +44,4 @@ So if the shooting mechanic is not useful in the game, why keeping it? Well, bec
 
 Before going any further, I want to sit down and elaborate a decent narrative system that will also be used n my final project. I’ll discuss here only what is linked with this game, but I think it’s important at this point to have the general flow of my story while thinking of how it will be reflected in my other iterations. Or as I should start called them, phases, since they will be at the end all parts of the same game.
 
-# Narration 03.09.18
+# Narration // 03.09.18
