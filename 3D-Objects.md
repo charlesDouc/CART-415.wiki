@@ -20,7 +20,7 @@ More like an exploration game. You are exploring an environment that his, your h
 
 #### Invasion
 
-I don’t know my idea is pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of the military or conflicts. It’s unbreakable, it’s huge and it’s terrifying. In real life, of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I’m not sure about this idea. It seems dark and has too much of a moral sense into it. I don’t know.
+I don’t know my ideas are pivoting around the war theme, but this is another one. If we take the model of tanks, it is a powerful symbol of the military or conflicts. It’s unbreakable, it’s huge and it’s terrifying. In real life, of course. Not in the low poly and naive version of the game. So why not recreate the terror of a war using the art style of TANKS!. Trying to make it look serious and awful. Maybe by referring to an actual war, but maybe that would be too much of a direct connection. I’m not sure about this idea. It seems dark and has too much of a moral sense into it. I don’t know.
 
 # Rough prototype // 03.05.18
 
