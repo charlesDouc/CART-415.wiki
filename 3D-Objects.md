@@ -45,3 +45,12 @@ So if the shooting mechanic is not useful in the game, why keeping it? Well, bec
 Before going any further, I want to sit down and elaborate a decent narrative system that will also be used n my final project. I’ll discuss here only what is linked with this game, but I think it’s important at this point to have the general flow of my story while thinking of how it will be reflected in my other iterations. Or as I should start called them, phases, since they will be at the end all parts of the same game.
 
 # Narration // 03.09.18
+
+I now need to clarify things a bit. While I was sketching out my narrative scheme, I came to realize that I need to slow down and simplify the concept of *Contact*. Since I want *Contact*, *Dialogue* and *Projection* to be part of the same game, I need to create a flow to link all of them. The concept so far of this iteration introduce a bunch of new mechanics, that won't be there in the other parts. Same with the communication mechanic of *Dialogue*. The result of not following the same mechanics will create confusion into the player (who would get frustrated because each level dumps what he just learned).
+
+That said, I want to make *Contact*, with the idea that it will be part of something bigger. The mechanics present it the iteration, will be the same that the ones in the other parts (saying that I will adjust them in consequence). 
+
+When I structured my narrative, I saw that what I had so far was a bit dark. I decided that I don't want to go that way. I want my story to be less heavy and more cheerful. I will make the emphasis on the communication mechanic since I think it's interesting in a video game context. I'll  also get rid of the adaptive aspect that I wanted to integrate. I think it would have been interesting, but I prefer having a solid linear story than a okay-ish split narration. Also, it's not a long game and doesn't have a lot of margins to get crazy with story trees (like I first imagined it). Having a linear structure will give me the advantage of polishing and adding details on the lore of my world.
+
+Here's the a visual representation of the narration scheme.
+[!]()
