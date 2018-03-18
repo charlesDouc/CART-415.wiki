@@ -53,4 +53,6 @@ That said, I want to make *Contact*, with the idea that it will be part of somet
 When I structured my narrative, I saw that what I had so far was a bit dark. I decided that I don't want to go that way. I want my story to be less heavy and more cheerful. I will make the emphasis on the communication mechanic since I think it's interesting in a video game context. I'll  also get rid of the adaptive aspect that I wanted to integrate. I think it would have been interesting, but I prefer having a solid linear story than a okay-ish split narration. Also, it's not a long game and doesn't have a lot of margins to get crazy with story trees (like I first imagined it). Having a linear structure will give me the advantage of polishing and adding details on the lore of my world.
 
 Here's the a visual representation of the narration scheme.
-[!]()
+![]()
+
+# Mechanics // 03.11.18
