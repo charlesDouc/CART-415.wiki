@@ -44,7 +44,7 @@ So if the shooting mechanic is not useful in the game, why keeping it? Well, bec
 
 Before going any further, I want to sit down and elaborate a decent narrative system that will also be used n my final project. I’ll discuss here only what is linked with this game, but I think it’s important at this point to have the general flow of my story while thinking of how it will be reflected in my other iterations. Or as I should start called them, phases, since they will be at the end all parts of the same game.
 
-# Narration // 03.09.18
+# Narration // 03.11.18
 
 I now need to clarify things a bit. While I was sketching out my narrative scheme, I came to realize that I need to slow down and simplify the concept of *Contact*. Since I want *Contact*, *Dialogue* and *Projection* to be part of the same game, I need to create a flow to link all of them. The concept so far of this iteration introduce a bunch of new mechanics, that won't be there in the other parts. Same with the communication mechanic of *Dialogue*. The result of not following the same mechanics will create confusion into the player (who would get frustrated because each level dumps what he just learned).
 
@@ -55,4 +55,43 @@ When I structured my narrative, I saw that what I had so far was a bit dark. I d
 Here's the a visual representation of the narration scheme.
 ![]()
 
-# Mechanics // 03.11.18
+# Chaos, chaos, chaos // 03.17.18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
