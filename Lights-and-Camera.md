@@ -109,8 +109,9 @@ Down the road, I found a lot of new ways to interact with the camera in Unity. I
 
 For now, it’s time for me to send this prototype to my friends and colleagues to hear some feedback about it. Nobody except me test the prototype so I’M eager to see how people will react to it.
 
-That was **Projection**.
-Enjoy.
+That was **Projection**. Enjoy.
+
+CD
 
 ## Builds
 

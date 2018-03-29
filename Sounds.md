@@ -140,9 +140,9 @@ I think my job with *Dialogue* is not over. I want to tweak some elements to hel
 * Modify the random noises
 * If I have time, I'll fix the collision with objects and the tank
 
-That's it for now. Hope you'll like it. That was **Dialogue**.
+That's it for now. Hope you'll like it. That was **Dialogue**. Enjoy.
 
-Enjoy.
+CD
 
 ## Builds
 - [Mac build](https://drive.google.com/open?id=1gIbwvquw86Z3oEWmQjwKPU-C-8I-m2mK)
