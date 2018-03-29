@@ -57,6 +57,72 @@ Here's the a visual representation of the narration scheme.
 
 # Chaos, chaos, chaos // 03.17.18
 
+Where to begin. I got stucked. I think I went to far. The narrative aspect of my game was suppose to help me frame what my project would be like. Having a beginning, a middle and an end sounded at first like a good structure to assemble all the iterations together. At last, it didn't work that well. I still have a story to tell, but something was stopping to get to the point directly. The main problem was the tanks themselves. I think so far all my iterations are far from the original game. The only real aspect that I kept is the tank's mesh. It was fine working with it so far, without any issues. However, now that I want to integrate somehow a narrative to my game, using a tank seems out of context and like a long strech. I also found dissapointing to build a story with depth and detail while the main mesh of the game is not from my creation. 
+
+I first thought of ditching the tank for all my iterations, but it didn't feel right for the sake of the class. We pass a whole semester on rethinking the mechanism of the original *TANKS!* game. I felt like I was missing the point of the course by ditching what was left of it. Another reason to my retiscence to go down this path, is for my own health. I'm developping this semester 4 major games at the same time (counting the Ubisoft Game Lab). I see all deadlines coming closer and closer. I'm normally good with time management, but pushing to hard my limits would probably break my flow and I'm scare at this point of delivering projects that are not polished or that lack in quality.   
+
+![]()
+
+That said, I think my final game will just be a library of three different games, with different mechanism. Although, even if no direct narrative will be told inside those, it should still live and connect them on some level. They would live in the same universe, telling something with missing parts. I wanted so badly to have a narrative that I forgot the whole point of this class. I will instead go back in my iterations, polish them and then make a coherent universe (that is not focus on story telling).
+
+Now now. Let's get back on the subject. Enough talking about the final project while the third iteration is not yet complete. Knowing that I'll need also to rethink the manner I'm developping this last part.
+
+# Back on track // 03.20.18
+
+I decided to explore a new way to naviguate in this iteration. Since it's based on 3D objects, my focus is mainly on naviguation in the 3 axis environment. I'm a fan of illusions and surrealism. I thing this aspect can be seen especially in my game *Projection*.
+
+The main difference here from my other work in this class is that it's using a first person camera. Leaving all the place to the environment and the objects living into it. Like all other experimental game that I make, I wanted to learn something new out of it (mainly on the technical side). After some discussions with my friends, I decided to look out for portals inside Unity. Oh boy was I naive at that time *Easy! It's just teleporting the player around the map when he collides with an invisible trigger"*. Yes, that's the gist of it. However, it needs to be smooth and I didn't want something like a lame flat texture that you go in and you just got teleported. I was looking for a result similar to what we can find in the **Portal** series (*Valve*). Portals that you can actually see through it. How to do that, I have no idea (lol).
+
+At first I checked on the asset store of course, to see if they had a free plugins that could at least give me clue on where to begin. I got some interesting and other useless solutions. The closest asset to what I actually wanted was **[Gater](https://assetstore.unity.com/packages/tools/particles-effects/gater-portals-system-59185)** by MAD;SCIENTISTS. But it was far from beign optimized. Importing the prefabs into my scene made fatal crashes to my unity editor. I then turned around to see some tutorial online on how we can do portals, but most of them were inacurate with what I was looking for. I was near dropping the idea of portals until I saw that [Brackeys](https://www.youtube.com/watch?v=cuQao3hEKfs&t=623s), the same guy who taught me the basics of C# and Unity, had a tutorial on portals. That was it. After a fairly short 25 minutes tutorial, I got it. I knew how the portals I wanted would work.
+
+It is important to mention at this point that the code I use in this iteration for the portals are based from that tutorial. I play with it and modify it to fit the spirit of my game, but the core concept from it come from someone else. 
+
+Now that I have portals, it's easy to mess with the naviguation system. Get the player lost in the environment is my main point. The horror game (I can't even play it.. too scary) **Layers of Fear** by *Bloober Team* used a lot of this kind of naviguation to emphasis the madness of your character. I don't want to go down on the horror path, but I really like the idea of seeing the same environment from different perspectives. 
+
+![]()
+
+I developed a symetrical and abstract environment. I found it interesting while keeping a minimalit aspect. I didn't want the player to be too much lost in the environment. After all, he'll be there for less than 5 minutes total. I want the picture of his surronding to be clear, with a little of confusion. I also want a final scene/environment to be completely different so it can create some kind of contrast with the rest of the game.
+
+I texture things in *Substance Painter* without passing too much time on details (concentrate first on the mechanics before getting into esthetics). The environment is based from a lot of cubes, which is the purest 3D object that Unity can deliver out of the box (even if those cubes come from Blender since they needed UV). 
+
+# Conclusion // 03.22.18
+
+![]()
+
+Forget about *Contact*, this is *Farewell*. Yes, this result is far from the rough prototype's original idea. However, it's for the best. This iteration simplifies my ideas and helps me staying on track and focus on the real subject of the assignment. 
+
+The game begins as the player stands outside from the tank. A ladder has been placed on it to indicate that you just got out of it to continue your journey by foot. Like in *Projection*, the path is mainly linear. You go forward, enter portal and spawn somewhere else in the environment. The more portals you go in, the more distance you take from the environment. At one point, you stand so far from the symetric cubes scene that they just end up disapearing. 
+
+This leads to my favorite part of the game. A long and narrow corridor with a portal at the end. The closer you get to the portal, the *empty* ambiant metalic sound seems to let place to a more nature surrounding (water, birds and insects). The portal changes color and you can at some point see the sky for the first time behin the same monolith, present in *Projection* and *Dialogue*. The moment you get on the other side, no more black background. Only a sunrise sky over water. As you walk toward the monolith, you start to hear a vibration coming out of it. After getting up the stairs leading to it. You stand so close to it that you can actually touch it. Although, the moment you get to this distance, white screen. Nothing. *Reboot the game*.
+
+![]()
+
+The main issue that I had with portals is on the optimization side. As every project in this class, I made the mistake to develop too much on my Windows PC rather than my MAC. Knowing that the presentations are always happening on my mac, I always need to make sure that my Windows version is also playable on MAC. 
+
+Why portals are so heavy on the graphics is because I use a plane with a shader texture on it. That texture is generated each frame by camera calculating *how it should look* on the other side of the portal depending on the first person head's position. That said, having multiple portals running at the same time makes a lot of rendering happening together. Really hard process on the GPU. In total, there are 12 portals in the scene. My first versions of the game had all of them opened at the same time (allowing to the player to go back into a previous portal). It was really nice and I could see some puzzle creation through that many portals. Although, I can explain how much my MAC exploded when I launched the game on it. 
+
+That's why, for optimization matter, I desactivated the going back functionality. Eliminating at the same half of the portals' cameras. It was already better, but needed more improvements. I implemented after a system that only let one camera active at a time. The process is simple: 
+ 
+```
+Portal A Camera = Active
+// When player gets into the portal and get out through Portal B
+Portal A Camera = Inactive
+Portal B Collider = Inactive (unable to go back)
+Portal C Camera = Active
+// Repeat process
+```
+
+So that way, I'm sure to have the best optimization for the portals. It's far from being the perfect solution since it restricts me on puzzle creation and all, but I think for the matter of this iteration it's fine. I'll look more into it when I'll work on assembling all my work in the same final game.
+
+I think I said it all. As this iteration's journal illustrate, it has been a chaotic path. Lots of plot twist. I'm although happy with the direction of the project. I'm even glad now that I need to concentrate my effort on making all my iterations better games. I have a lot to say on that matter, but I'll let it for my final project design process. 
+
+On that note, that was *Farewell*. Enjoy.
+CD
+
+
+
+
+
 
 
 
