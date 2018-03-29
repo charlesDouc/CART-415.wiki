@@ -6,3 +6,4 @@
   * [Updates](https://github.com/charlesDouc/CART-415/wiki/Sounds-Update)
 * [**3D Objects**](https://github.com/charlesDouc/CART-415/wiki/3D-Objects)
   * [Reference](https://github.com/charlesDouc/CART-415/wiki/3D-Objects-Reference)
+* [**Final Project**](https://github.com/charlesDouc/CART-415/wiki/Final-Project)
