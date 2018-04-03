@@ -9,31 +9,34 @@ Also, the whole project will be updated to Unity 2018. I decided to move the gam
 #### Projection
 
 It seems such a long time since I worked on that project. Coming back into it, I can see that it’s a bit of a mess. The scene needs a lot of optimizations and bugs fixing. Some camera changes are glitchy if the player alternate from one to another quickly. To be clearer about the modifications that I want to bring, here’s a complete list of my next update on *Projection*:
-	* Add volumetric lighting to the scene
-	* Fix the cameras’ position (so the tank doesn’t get out of the screen)
-	* Enhance the textures and smoothness of all surfaces
-	* Add more sequences
+
+* Add volumetric lighting to the scene
+* Fix the cameras’ position (so the tank doesn’t get out of the screen)
+* Enhance the textures and smoothness of all surfaces
+* Add more sequences
 
 #### Dialogue
 
 I’ve already made a major update for this iteration (available [here]()), that I decided to do after the playtest in class. However, I believe there’s still thought to do with the game. The control seems weird. The collision is not perfect and the puzzle is quite annoying again to some people. Here are the next steps in my fixes of *Dialogue*:
-	* Fix the tank’s rigid body
-	* Add more scenery
-	* Rectify the puzzle
-	* Add more feedback between the entity and the player
-	* Rethink the ending of the game
-	* Enhance the textures and smoothness of all surfaces
-	* Fix the camera’s movement
+
+* Fix the tank’s rigid body
+* Add more scenery
+* Rectify the puzzle
+* Add more feedback between the entity and the player
+* Rethink the ending of the game
+* Enhance the textures and smoothness of all surfaces
+* Fix the camera’s movement
 
 #### Farewell
 
 The weakest iteration of the entire project, in my opinion. There’s a to do with the portals. I will probably need to find a way to make them more efficient to the software. If they become too much of a pain, I’ll replace the actual renders for each portal by an authentic bright light. It would be less impressive but will give a better experience for the player. Here’s my complete list of changes for *Farewell*:
-	* Fix the portal efficiency
-	* Add a puzzle or other variant (so it’s not just going forward)
-	* Create more interesting effect like the actual last portal
-	* Replace the ladder 
-	* Fix the ending
-	* Enhance the scenery of the last sequence
+
+* Fix the portal efficiency
+* Add a puzzle or other variant (so it’s not just going forward)
+* Create more interesting effect like the actual last portal
+* Replace the ladder 
+* Fix the ending
+* Enhance the scenery of the last sequence
 
 # Main Menu // 04.01.18
 
