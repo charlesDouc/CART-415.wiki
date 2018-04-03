@@ -17,7 +17,7 @@ It seems such a long time since I worked on that project. Coming back into it, I
 
 #### Dialogue
 
-I’ve already made a major update for this iteration (available [here]()), that I decided to do after the playtest in class. However, I believe there’s still thought to do with the game. The control seems weird. The collision is not perfect and the puzzle is quite annoying again to some people. Here are the next steps in my fixes of *Dialogue*:
+I’ve already made a major update for this iteration (available [here](https://github.com/charlesDouc/CART-415/wiki/Sounds-Update)), that I decided to do after the playtest in class. However, I believe there’s still thought to do with the game. The control seems weird. The collision is not perfect and the puzzle is quite annoying again to some people. Here are the next steps in my fixes of *Dialogue*:
 
 * Fix the tank’s rigid body
 * Add more scenery
@@ -39,4 +39,3 @@ The weakest iteration of the entire project, in my opinion. There’s a to do wi
 * Enhance the scenery of the last sequence
 
 # Main Menu // 04.01.18
-
