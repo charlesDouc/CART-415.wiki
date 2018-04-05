@@ -52,16 +52,13 @@ That said, I want to make *Contact*, with the idea that it will be part of somet
 
 When I structured my narrative, I saw that what I had so far was a bit dark. I decided that I don’t want to go that way. I want my story to be less heavy and more cheerful. I will make the emphasis on the communication mechanic since I think it’s interesting in a video game context. I’ll also get rid of the adaptive aspect that I wanted to integrate. I think it would have been interesting, but I prefer having a solid linear story than an okay-ish split narration. Also, it’s not a long game and doesn’t have a lot of margins to go crazy on the story trees (like I first imagined it). Having a linear structure will give me the advantage of polishing and adding details to the lore of my world.
 
-Here’s a visual representation of the narration scheme.
-![]()
-
 # Chaos, chaos, chaos // 03.17.18
 
 Where to begin. I got stuck. I think I went too far. The narrative aspect of my game was supposed to help me frame what my project would be like. Having a beginning, a middle and an end sounded at first like a good structure to assemble all the iterations. At last, it didn’t work that well. I still have a story to tell, but something was stopping getting to the point directly. The main problem was the tanks themselves. I think so far all my iterations are far from the original game. The only real aspect that I kept is the tank’s mesh. It was fine working with it so far, without any issues. However, now that I want to integrate somehow a narrative of my game, using a tank seems out of context and like a long stretch. I also found disappointing to build a story with depth and detail while the main mesh of the game is not from my creation. 
 
 I first thought of ditching the tank for all my iterations, but it didn’t feel right for the sake of the class. We have a whole semester on rethinking the mechanism of the original *TANKS!* game. I felt like I was missing the point of the course by ditching what was left of it. Another reason for my reticence to go down this path is for my own health. I’m developing this semester 4 major games at the same time (counting the Ubisoft Game Lab). I see all deadlines coming closer and closer. I’m normally good with time management, but pushing too hard my limits would probably break my flow and I’m scared at this point of delivering projects that are not polished or that lack of quality.   
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/farewell-chaos.jpg)
 
 That said, I think my final game will just be a library of three different games, with different mechanism. Although, even if no direct narrative will be told inside those, it should still live and connect them on some level. They would live in the same universe, saying something with missing parts. I wanted so badly to have a narrative that I forgot the whole point of this class. I will instead go back to my iterations, polish them and then make a coherent universe (that is not focusing on storytelling).
 
@@ -79,7 +76,7 @@ It is important to mention at this point that the code I use in this iteration o
 
 Now that I have portals, it’s easy to mess with the navigation system. Get the player lost in the environment is my main point. The horror game (I can’t even play it… too scary) **Layers of Fear** by *Bloober Team* used a lot of this kind of navigation to emphasis the madness of your character. I don’t want to go down on the horror path, but I really like the idea of seeing the same environment from different perspectives. 
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/Farewell.jpg)
 
 I developed a symmetrical and abstract environment. I found it interesting while keeping a minimalist aspect. I didn’t want the player to be too much lost in the environment. After all, he’ll be there for less than 5 minutes total. I want the picture of his surroundings to be clear, with a little confusion. I also want a final scene/environment to be completely different so it can create some kind of contrast with the rest of the game.
 
@@ -87,7 +84,7 @@ I texture things in *Substance Painter* without passing too much time on details
 
 # Conclusion // 03.22.18
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/farewell-screenshot1.jpg)
 
 Forget about *Contact*, this is *Farewell*. Yes, this result is far from the rough prototype’s original idea. However, it’s for the best. This iteration simplifies my ideas and helps me stay on track and focus on the real subject of the assignment. 
 
@@ -95,7 +92,7 @@ The game begins as the player stands outside of the tank. A ladder has been plac
 
 This leads to my favourite part of the game. A long and narrow corridor with a portal at the end. The closer you get to the portal, the *empty* ambient metallic sound seems to let place to a more natural ambiance (water, birds and insects). The portal changes colour and you can at some point see the sky for the first time behind the same monolith, present in *Projection* and *Dialogue*. The moment you get on the other side, no more black background. Only a sunrise sky over water. As you walk toward the monolith, you start to hear a vibration coming out of it. After getting up the stairs leading to it. You stand so close to it that you can actually touch it. Although, the moment you get to this distance, white screen. Nothing. *Reboot the game*.
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/screenshots/farewell-screenshot2.jpg)
 
 The main issue that I had with portals is on the optimization side. As every project in this class, I made the mistake develop too much on my Windows PC rather than my MAC. Knowing that the presentations are always happening on my mac, I always need to make sure that my Windows version is also playable on MAC. 
 
