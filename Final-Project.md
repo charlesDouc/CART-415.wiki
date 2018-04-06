@@ -26,6 +26,7 @@ I’ve already made a major update for this iteration (available [here](https://
 * Rethink the ending of the game
 * Enhance the textures and smoothness of all surfaces
 * Fix the camera’s movement
+* Clipping on the terrain
 
 #### Farewell
 
