@@ -40,3 +40,15 @@ The weakest iteration of the entire project, in my opinion. There’s a to do wi
 * Enhance the scenery of the last sequence
 
 # Main Menu // 04.01.18
+
+Something that I want to integrate in this final version is a main menu. I want all my project to be linked from there so it’s the player’s choice to decide which iteration to play. 
+
+I picture the menu to be more interactive and visually interesting than a simple menu with normal commands (play, option, credit, exit). The menu will live in a 3D scene and will operate via horizontal translations. Each game will own their own full-screen frame, showcasing one or few elements key to the version they’re representing. For example, *Projection* would have a miniature sequence of the game floating in the air. *Dialgogue* would have the giant entity rotating on itself. And finally, *Farewell* would have many floating cubes with a narrow path leading to a portal. 
+
+![]()
+
+Each frame would have the title of the game, a small description and a play button. It’s a plan that the menu has some movement to it, so it doesn’t look flat and static. 
+
+Talking of the menu, I will integrate a pause menu to all the iterations. That way, it will be easy for the player to go back to the main menu and change scenes. The other way to get back to the main menu is obviously by finishing a game.
+
+No need to say that I will customize the splash screen of the software, getting rid of the *made in Unity* logo.
