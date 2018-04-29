@@ -121,7 +121,7 @@ I then started to enhance some visual of my games. **Projection** now has some n
 
 I then decided to put the tank on its side at least, to show that it broke or fell and that you had to get out. I didn’t reintegrate the movement of steps to the camera, I think the game works best while you don’t know who you’re controlling (a spirit, human, alien, nothing).
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/final_farewellTank.png)
 
 Those are my main upgrades from my original games. Again, most of my time went into my main menu. A lot of fixes weren’t touched so I don’t break more stuff. In the end, I something that blocks me a lot is from the tank mesh itself. I think I can develop something bigger from all my iterations without the use of the tank. After all, my goal with all of them was to experiment with new mechanics. 
 
