@@ -72,12 +72,14 @@ No need to say that I focused on the main menu and UI elements for most of my ti
 I discovered a really efficient function for the camera movement. It works a bit like a *Lerp()*, but it is especially for the camera and add smoothness when near the destination. 
 
 ```csharp
-	// Animation sequence to go from a pos to another
-		if (m_isMoving) 
-		{
-			// Start movement animation with an easing effect
-			transform.position = Vector3.SmoothDamp(transform.position, m_targetPositions[m_currentTarget].position, ref m_velocity, m_smoothTime);
-		}
+
+// Animation sequence to go from a pos to another
+if (m_isMoving) 
+{
+    // Start movement animation with an easing effect
+    transform.position = Vector3.SmoothDamp(transform.position, 
+    m_targetPositions[m_currentTarget].position, ref m_velocity, m_smoothTime);
+}
 
 ```
 
