@@ -115,7 +115,7 @@ I then started to enhance some visual of my games. **Projection** now has some n
 
 ![]()
 
-**Dialogue** has now snow textures on the ground. The entity and cubes have more details and reflections, compared to the original matte colours. I discovered that putting too much stuff became ugly and disconnect from my original vision of the game. That said, I added a giant wall behind the player initial position, and that’s pretty much it. Tank speed has been upgraded and I added a cheap fix for the rigid body. By pressing **R**, the tank is now reset in the air. That iteration had a lot of fixes in the past, check my *[Sound Update]()* for more details. 
+**Dialogue** has now snow textures on the ground. The entity and cubes have more details and reflections, compared to the original matte colours. I discovered that putting too much stuff became ugly and disconnect from my original vision of the game. That said, I added a giant wall behind the player initial position, and that’s pretty much it. Tank speed has been upgraded and I added a cheap fix for the rigid body. By pressing **R**, the tank is now reset in the air. That iteration had a lot of fixes in the past, check my *[Sound Update](https://github.com/charlesDouc/CART-415/wiki/Sounds-Update)* for more details. 
 
 **Farewell** had a lot of scenery modifications in the end sequence to make it more spectacular. I got rid of the ladder at the beginning. I wanted the top of the tank to be open, although, the .fbx file was not compatible with *Blender*, which was frustrating for me. The only piece that is from the original game is not even customizable. 
 
@@ -141,7 +141,7 @@ This project is officially my second project in Unity 3D. It is, for now, one of
 
 I still have some problem with my iterations. I find **Projection** to be a bit confusing. **Dialogue** feels a bit glitchy again and **Farewell** still is just a portal demo. But at the end, I’m pleased with the progress of all of them. I’m really satisfied with my main menu and the game is totally playable. 
 
-I think I’ve said it all. I’ll continue this summer developing other small game. I have some projects already started. All my work will be available on my [website]() soon.
+I think I’ve said it all. I’ll continue this summer developing other small game. I have some projects already started. All my work will be available on my [website](www.charlesdoucet.com) soon.
 
 That was my game of TANK. 
 
