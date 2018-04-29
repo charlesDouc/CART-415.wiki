@@ -117,7 +117,7 @@ I then started to enhance some visual of my games. **Projection** now has some n
 
 **Dialogue** has now snow textures on the ground. The entity and cubes have more details and reflections, compared to the original matte colours. I discovered that putting too much stuff became ugly and disconnect from my original vision of the game. That said, I added a giant wall behind the player initial position, and that’s pretty much it. Tank speed has been upgraded and I added a cheap fix for the rigid body. By pressing **R**, the tank is now reset in the air. That iteration had a lot of fixes in the past, check my *[Sound Update](https://github.com/charlesDouc/CART-415/wiki/Sounds-Update)* for more details. 
 
-**Farewell** had a lot of scenery modifications in the end sequence to make it more spectacular. I got rid of the ladder at the beginning. I wanted the top of the tank to be open, although, the .fbx file was not compatible with *Blender*, which was frustrating for me. The only piece that is from the original game is not even customizable. 
+**Farewell** had a scenery modification in the end sequence to make it more spectacular. I got rid of the ladder at the beginning. I wanted the top of the tank to be open, although, the .fbx file was not compatible with *Blender*, which was frustrating for me. The only piece that is from the original game is not even customizable. 
 
 I then decided to put the tank on its side at least, to show that it broke or fell and that you had to get out. I didn’t reintegrate the movement of steps to the camera, I think the game works best while you don’t know who you’re controlling (a spirit, human, alien, nothing).
 
