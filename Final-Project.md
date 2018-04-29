@@ -113,7 +113,7 @@ I decided to let it go. After many tests, making the object heavier, messing wit
 
 I then started to enhance some visual of my games. **Projection** now has some nice shaders and textures, not that much more visible, but there. For example, now all pillars and objects in the dark can be seen without having a light on them. That helps for the player’s orientation. Also, I block the ratio of the screen to 16:9, so the camera’s triggers can be more accurate on the player’s monitor.
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/final_projectionMonolith.png)
 
 **Dialogue** has now snow textures on the ground. The entity and cubes have more details and reflections, compared to the original matte colours. I discovered that putting too much stuff became ugly and disconnect from my original vision of the game. That said, I added a giant wall behind the player initial position, and that’s pretty much it. Tank speed has been upgraded and I added a cheap fix for the rigid body. By pressing **R**, the tank is now reset in the air. That iteration had a lot of fixes in the past, check my *[Sound Update](https://github.com/charlesDouc/CART-415/wiki/Sounds-Update)* for more details. 
 
