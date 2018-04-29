@@ -57,7 +57,7 @@ The first thing that I did is a huge clean-up in my Unity project file. It was a
 
 I started by deleting all the original files from the *TANKS!* game. I didn’t need all the environmental meshes and scripts. I only required the tank mesh and the scripts linked to it. It was a bit tricky, because deleting something is a non-return command in Unity. If I made a mistake, I needed to reload my last commit and restart from there. That’s why I made all my modifications from another branch before committing everything to the master.
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/final_sourceTree.png)
 
 After the original game, the clean-up for each iteration was more straight forward. The main issue was that each iteration had a script called more or less the same: *gameMaster.cs*, *gameMasterController.cs*, *levelMaster.cs*. I knew that my main menu will have a master game controller that won’t be deleted when a scene loads. That’s why it was a problem that needed to be fixed. I decided to rename each iteration master script by the name of the game + *LevelMaster.cs*. The fix took me more time than I expected, knowing that I had to change the name of all public functions the scripts are called. But at the end, it worked out without any major bugs. 
 
