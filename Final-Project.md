@@ -89,7 +89,7 @@ In the end, my main menu manager (that is at the same time my Game Master) only 
 
 I wanted my menu to be elegant and interesting. That said, all the iterations have a visual representation of them, living in a 3D space. It was important for me not to let them static. I desired them to have a bit of movement. Also, I added sound effect that represent each game. 
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/final_projectionMenu.jpg)
 
 * **Projection** displays the tank on the plane with pillars surrounding it. The plane seems to disappear behind a pillar, to appeal to the illusion aspect of the game. A red light is glowing on the scene. The torchlight of the tank is flickering and only the engine of the vehicle can be heard. 
 
@@ -99,7 +99,7 @@ I wanted my menu to be elegant and interesting. That said, all the iterations ha
 
 I also wanted a credit scene to be an extension of my menu. I didn’t want it to be only displayed over the game or accessible under a simpler menu. I added another interactive scene after **Farewell** where only text can be visible. I found the sequence to be boring compared to the other one. Also, the lack of lights made the scene distant from the others. That’s why I integrated some floating tanks with white lights to make the credits more appealing. 
 
-![]()
+![](https://github.com/charlesDouc/CART-415/blob/master/Screenshots/final_creditMenu.jpg)
 
 One last point with the UI is in the game. I now added a pause menu, that let the player see the controls and gives access to return to the main menu. The pause menu also freeze the current game.
 
